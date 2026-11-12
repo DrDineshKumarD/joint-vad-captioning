@@ -1,0 +1,2182 @@
+{
+  "seed_order": [
+    42,
+    43,
+    44
+  ],
+  "metric_rows": [
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "A",
+      "endpoint": "video_roc_auc",
+      "role": "development_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/A/video_roc_auc",
+      "mean": 0.9596127466497837,
+      "sample_sd": 0.0017574301258195559,
+      "seed_values": [
+        0.9580563469452358,
+        0.9615186767964545,
+        0.9592632162076606
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "A",
+      "endpoint": "average_precision",
+      "role": "development_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/A/average_precision",
+      "mean": 0.959066299580135,
+      "sample_sd": 0.0019429151071110775,
+      "seed_values": [
+        0.9568624768124642,
+        0.9605319320383695,
+        0.9598044898895716
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "B",
+      "endpoint": "video_roc_auc",
+      "role": "development_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/B/video_roc_auc",
+      "mean": 0.9596786957898069,
+      "sample_sd": 0.0015263771384921132,
+      "seed_values": [
+        0.9585707502374169,
+        0.9614197530864198,
+        0.959045584045584
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "B",
+      "endpoint": "average_precision",
+      "role": "development_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/B/average_precision",
+      "mean": 0.9593595637450445,
+      "sample_sd": 0.0018304079693504593,
+      "seed_values": [
+        0.9573636199584796,
+        0.9609596565854102,
+        0.9597554146912439
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "C",
+      "endpoint": "video_roc_auc",
+      "role": "development_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/C/video_roc_auc",
+      "mean": 0.953914740951778,
+      "sample_sd": 0.0022457497884784644,
+      "seed_values": [
+        0.9516856600189934,
+        0.9538817663817664,
+        0.9561767964545742
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "C",
+      "endpoint": "average_precision",
+      "role": "development_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/C/average_precision",
+      "mean": 0.949690671176994,
+      "sample_sd": 0.004990077317846734,
+      "seed_values": [
+        0.9468557610506865,
+        0.9467637810570498,
+        0.955452471423246
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "D",
+      "endpoint": "video_roc_auc",
+      "role": "development_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/D/video_roc_auc",
+      "mean": 0.9531958953255248,
+      "sample_sd": 0.0054333286775807895,
+      "seed_values": [
+        0.9521802785691674,
+        0.9483420386198164,
+        0.959065368787591
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "arm": "D",
+      "endpoint": "average_precision",
+      "role": "development_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/metrics/D/average_precision",
+      "mean": 0.9515178249197028,
+      "sample_sd": 0.006946078092051788,
+      "seed_values": [
+        0.9470888997264247,
+        0.9479412196454615,
+        0.9595233553872221
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "A",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/A/average_precision",
+      "mean": 0.9607760952850498,
+      "sample_sd": 0.0031860858957265463,
+      "seed_values": [
+        0.9606429410640925,
+        0.9640266707937737,
+        0.9576586739972831
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "A",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/A/false_positive_rate",
+      "mean": 0.07111111111111111,
+      "sample_sd": 0.023412563895228312,
+      "seed_values": [
+        0.07333333333333333,
+        0.04666666666666667,
+        0.09333333333333334
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "A",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/A/recall",
+      "mean": 0.9166666666666666,
+      "sample_sd": 0.0229610732404594,
+      "seed_values": [
+        0.9071428571428571,
+        0.9,
+        0.9428571428571428
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "A",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/A/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.8911862990810359,
+      "sample_sd": 0.010454713308056824,
+      "seed_values": [
+        0.8946115288220551,
+        0.8994987468671679,
+        0.8794486215538848
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "A",
+      "endpoint": "video_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/A/video_roc_auc",
+      "mean": 0.959888888888889,
+      "sample_sd": 0.002202391677365591,
+      "seed_values": [
+        0.9583095238095238,
+        0.962404761904762,
+        0.958952380952381
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "B",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/B/average_precision",
+      "mean": 0.960811204084556,
+      "sample_sd": 0.0014962988968702327,
+      "seed_values": [
+        0.9608860895597051,
+        0.9622686541568458,
+        0.9592788685371173
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "B",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/B/false_positive_rate",
+      "mean": 0.08666666666666667,
+      "sample_sd": 0.011547005383792516,
+      "seed_values": [
+        0.07333333333333333,
+        0.09333333333333334,
+        0.09333333333333334
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "B",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/B/recall",
+      "mean": 0.9238095238095237,
+      "sample_sd": 0.01486904285332953,
+      "seed_values": [
+        0.9071428571428571,
+        0.9357142857142857,
+        0.9285714285714286
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "B",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/B/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.891687552213868,
+      "sample_sd": 0.008115748489354594,
+      "seed_values": [
+        0.8984962406015038,
+        0.893859649122807,
+        0.8827067669172932
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "B",
+      "endpoint": "video_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/B/video_roc_auc",
+      "mean": 0.9597857142857144,
+      "sample_sd": 0.0015716089362580582,
+      "seed_values": [
+        0.959,
+        0.9615952380952382,
+        0.9587619047619048
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "C",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/C/average_precision",
+      "mean": 0.9566576575285302,
+      "sample_sd": 0.007434173812971363,
+      "seed_values": [
+        0.9512847865817986,
+        0.9651420351906207,
+        0.953546150813171
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "C",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/C/false_positive_rate",
+      "mean": 0.11333333333333334,
+      "sample_sd": 0.011547005383792518,
+      "seed_values": [
+        0.10666666666666667,
+        0.10666666666666667,
+        0.12666666666666668
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "C",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/C/recall",
+      "mean": 0.9023809523809524,
+      "sample_sd": 0.03375582590180433,
+      "seed_values": [
+        0.8642857142857143,
+        0.9142857142857143,
+        0.9285714285714286
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "C",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/C/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.8716791979949874,
+      "sample_sd": 0.02407287414190137,
+      "seed_values": [
+        0.855764411027569,
+        0.8993734335839598,
+        0.8598997493734335
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "C",
+      "endpoint": "video_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/C/video_roc_auc",
+      "mean": 0.953174603174603,
+      "sample_sd": 0.006365000197425605,
+      "seed_values": [
+        0.947,
+        0.9597142857142857,
+        0.9528095238095238
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "D",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/D/average_precision",
+      "mean": 0.9513373685373591,
+      "sample_sd": 0.004716629945178605,
+      "seed_values": [
+        0.9462582193228695,
+        0.9555793768386042,
+        0.9521745094506039
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "D",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/D/false_positive_rate",
+      "mean": 0.10888888888888888,
+      "sample_sd": 0.036717136981907345,
+      "seed_values": [
+        0.10666666666666667,
+        0.07333333333333333,
+        0.14666666666666667
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "D",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/D/recall",
+      "mean": 0.9023809523809524,
+      "sample_sd": 0.02973808570665904,
+      "seed_values": [
+        0.8928571428571429,
+        0.8785714285714286,
+        0.9357142857142857
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "D",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/D/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.8569340016708438,
+      "sample_sd": 0.013711548640577007,
+      "seed_values": [
+        0.8443609022556391,
+        0.8715538847117794,
+        0.8548872180451128
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "arm": "D",
+      "endpoint": "video_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/metrics/D/video_roc_auc",
+      "mean": 0.9521349206349207,
+      "sample_sd": 0.004284016418528855,
+      "seed_values": [
+        0.9474761904761906,
+        0.9559047619047619,
+        0.9530238095238095
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "A",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/A/average_precision",
+      "mean": 0.9610332782499729,
+      "sample_sd": 0.0032291277544652607,
+      "seed_values": [
+        0.9608902903230018,
+        0.9643315247441328,
+        0.9578780196827841
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "A",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/A/false_positive_rate",
+      "mean": 0.07158836689038033,
+      "sample_sd": 0.02356969519653857,
+      "seed_values": [
+        0.0738255033557047,
+        0.04697986577181208,
+        0.09395973154362416
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "A",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/A/recall",
+      "mean": 0.9166666666666666,
+      "sample_sd": 0.0229610732404594,
+      "seed_values": [
+        0.9071428571428571,
+        0.9,
+        0.9428571428571428
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "A",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/A/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.8907083144101865,
+      "sample_sd": 0.010561529698682947,
+      "seed_values": [
+        0.8942069939950548,
+        0.8990765504364939,
+        0.878841398799011
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "A",
+      "endpoint": "video_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/A/video_roc_auc",
+      "mean": 0.9600511345477788,
+      "sample_sd": 0.0022549427191066256,
+      "seed_values": [
+        0.9584611697027805,
+        0.9626318312559923,
+        0.9590604026845637
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "B",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/B/average_precision",
+      "mean": 0.961038335475528,
+      "sample_sd": 0.0015429920741273219,
+      "seed_values": [
+        0.961132847921526,
+        0.9625318988685071,
+        0.9594502596365506
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "B",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/B/false_positive_rate",
+      "mean": 0.087248322147651,
+      "sample_sd": 0.011624502064220653,
+      "seed_values": [
+        0.0738255033557047,
+        0.09395973154362416,
+        0.09395973154362416
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "B",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/B/recall",
+      "mean": 0.9238095238095237,
+      "sample_sd": 0.01486904285332953,
+      "seed_values": [
+        0.9071428571428571,
+        0.9357142857142857,
+        0.9285714285714286
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "B",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/B/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.8912045213705405,
+      "sample_sd": 0.008191408434434019,
+      "seed_values": [
+        0.8980925468032497,
+        0.8933743755361558,
+        0.8821466417722158
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "B",
+      "endpoint": "video_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/B/video_roc_auc",
+      "mean": 0.9599153084052413,
+      "sample_sd": 0.001614033044571032,
+      "seed_values": [
+        0.9591562799616491,
+        0.9617689357622243,
+        0.9588207094918504
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "C",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/C/average_precision",
+      "mean": 0.9576575125013517,
+      "sample_sd": 0.006735216187072464,
+      "seed_values": [
+        0.9528432570851444,
+        0.9653542853466306,
+        0.95477499507228
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "C",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/C/false_positive_rate",
+      "mean": 0.10961968680089484,
+      "sample_sd": 0.01025184719229495,
+      "seed_values": [
+        0.10067114093959731,
+        0.10738255033557047,
+        0.12080536912751678
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "C",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/C/recall",
+      "mean": 0.9023809523809524,
+      "sample_sd": 0.03375582590180433,
+      "seed_values": [
+        0.8642857142857143,
+        0.9142857142857143,
+        0.9285714285714286
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "C",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/C/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.8736190307984727,
+      "sample_sd": 0.02208808249854916,
+      "seed_values": [
+        0.8587588938789927,
+        0.8990008578493214,
+        0.863097340667104
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "C",
+      "endpoint": "video_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/C/video_roc_auc",
+      "mean": 0.9540268456375839,
+      "sample_sd": 0.005730021061417507,
+      "seed_values": [
+        0.9483700862895494,
+        0.9598274209012464,
+        0.9538830297219559
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "D",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/D/average_precision",
+      "mean": 0.9524289046979867,
+      "sample_sd": 0.003894728655710494,
+      "seed_values": [
+        0.9481842541307615,
+        0.9558381322596408,
+        0.953264327703558
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "D",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/D/false_positive_rate",
+      "mean": 0.10514541387024608,
+      "sample_sd": 0.03378001984461185,
+      "seed_values": [
+        0.10067114093959731,
+        0.0738255033557047,
+        0.14093959731543623
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "D",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/D/recall",
+      "mean": 0.9023809523809524,
+      "sample_sd": 0.02973808570665904,
+      "seed_values": [
+        0.8928571428571429,
+        0.8785714285714286,
+        0.9357142857142857
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "D",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/D/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": 0.8591781467090546,
+      "sample_sd": 0.01073810603447941,
+      "seed_values": [
+        0.8502548317101478,
+        0.8710955240450118,
+        0.8561840843720039
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "arm": "D",
+      "endpoint": "video_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/metrics/D/video_roc_auc",
+      "mean": 0.9530441035474593,
+      "sample_sd": 0.0035733584649749158,
+      "seed_values": [
+        0.9490891658676894,
+        0.9560402684563758,
+        0.9540028763183126
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "A",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/A/frame_average_precision",
+      "mean": 0.22164152595139194,
+      "sample_sd": 0.0009122084318063015,
+      "seed_values": [
+        0.22264283319213132,
+        0.22142400141870255,
+        0.22085774324334195
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "A",
+      "endpoint": "frame_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/A/frame_roc_auc",
+      "mean": 0.8273920823050128,
+      "sample_sd": 0.0033162383558293087,
+      "seed_values": [
+        0.8287624024198408,
+        0.8298035500779731,
+        0.823610294417225
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/B/frame_average_precision",
+      "mean": 0.2209698536970162,
+      "sample_sd": 0.0009252221261832105,
+      "seed_values": [
+        0.22187946356462174,
+        0.22002977214174382,
+        0.2210003253846831
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/B/frame_roc_auc",
+      "mean": 0.8273494964779174,
+      "sample_sd": 0.0029278290382263768,
+      "seed_values": [
+        0.8293604223450431,
+        0.8286976086429599,
+        0.8239904584457493
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "C",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/C/frame_average_precision",
+      "mean": 0.22261475583189827,
+      "sample_sd": 0.013697623751290466,
+      "seed_values": [
+        0.21029020188598407,
+        0.23736213175347587,
+        0.22019193385623487
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "C",
+      "endpoint": "frame_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/C/frame_roc_auc",
+      "mean": 0.8159270297049422,
+      "sample_sd": 0.006489677036818593,
+      "seed_values": [
+        0.816160474646287,
+        0.822296834474383,
+        0.8093237799941565
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/D/frame_average_precision",
+      "mean": 0.2094751550609304,
+      "sample_sd": 0.011408998134294756,
+      "seed_values": [
+        0.19828945905311737,
+        0.20904094805895398,
+        0.2210950580707198
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/metrics/D/frame_roc_auc",
+      "mean": 0.8083994666614803,
+      "sample_sd": 0.006658198956325648,
+      "seed_values": [
+        0.8067432612729843,
+        0.8157294422493918,
+        0.8027256964620653
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "A",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/A/frame_average_precision",
+      "mean": 0.22167672809364966,
+      "sample_sd": 0.0009087086268472969,
+      "seed_values": [
+        0.22267340171974745,
+        0.22146252616192919,
+        0.22089425639927235
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "A",
+      "endpoint": "frame_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/A/frame_roc_auc",
+      "mean": 0.8273235366721403,
+      "sample_sd": 0.0033134951373381184,
+      "seed_values": [
+        0.8286825073221705,
+        0.829741493695972,
+        0.8235466089982781
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/B/frame_average_precision",
+      "mean": 0.2210055359785851,
+      "sample_sd": 0.000916905020067322,
+      "seed_values": [
+        0.22190648699450655,
+        0.22007346908157424,
+        0.22103665185967458
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/B/frame_roc_auc",
+      "mean": 0.827281648679393,
+      "sample_sd": 0.002921896573124264,
+      "seed_values": [
+        0.8292715702378554,
+        0.8286462723397213,
+        0.8239271034606026
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "C",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/C/frame_average_precision",
+      "mean": 0.22271498711016835,
+      "sample_sd": 0.013655228329429992,
+      "seed_values": [
+        0.21041629739765177,
+        0.23740961921995396,
+        0.22031904471289926
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "C",
+      "endpoint": "frame_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/C/frame_roc_auc",
+      "mean": 0.815969119975752,
+      "sample_sd": 0.006415436502898032,
+      "seed_values": [
+        0.8162479330326178,
+        0.822240604413652,
+        0.8094188224809864
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/D/frame_average_precision",
+      "mean": 0.20960774105690985,
+      "sample_sd": 0.011424327825603037,
+      "seed_values": [
+        0.19844829870312114,
+        0.20909522118217166,
+        0.22127970328543684
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/metrics/D/frame_roc_auc",
+      "mean": 0.8084912156878284,
+      "sample_sd": 0.006545523628758661,
+      "seed_values": [
+        0.8068735188378712,
+        0.815693902729074,
+        0.8029062254965401
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "observed_36",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "supplementary_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/metrics/frame_roc_auc/B",
+      "mean": 0.5459362007263979,
+      "sample_sd": 0.022647918587482913,
+      "seed_values": [
+        0.528641911344552,
+        0.5375948527700026,
+        0.571571838064639
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "observed_36",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "supplementary_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/metrics/frame_roc_auc/D",
+      "mean": 0.5250775922635308,
+      "sample_sd": 0.0101070964606205,
+      "seed_values": [
+        0.5341994743661393,
+        0.5142121409977951,
+        0.5268211614266578
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "observed_36",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/metrics/frame_average_precision/B",
+      "mean": 0.6237245540513859,
+      "sample_sd": 0.02899023860386068,
+      "seed_values": [
+        0.6115059374200064,
+        0.6028438088284053,
+        0.6568239159057464
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "observed_36",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/metrics/frame_average_precision/D",
+      "mean": 0.6008561633025223,
+      "sample_sd": 0.016459780192518893,
+      "seed_values": [
+        0.6094861393953078,
+        0.6112063380054652,
+        0.581876012506794
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "clean_35",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "correlated_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/clean_clip_sensitivity/metrics/B/frame_roc_auc",
+      "mean": 0.5363301793023982,
+      "sample_sd": 0.02230440652956789,
+      "seed_values": [
+        0.5175897409064293,
+        0.5304006100318647,
+        0.5610001869689009
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "clean_35",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "correlated_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/clean_clip_sensitivity/metrics/B/frame_average_precision",
+      "mean": 0.6262534557683325,
+      "sample_sd": 0.02789339144461545,
+      "seed_values": [
+        0.6135660494837087,
+        0.6069590314905458,
+        0.658235286330743
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "clean_35",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "correlated_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/clean_clip_sensitivity/metrics/D/frame_roc_auc",
+      "mean": 0.5238274811400815,
+      "sample_sd": 0.01325348272095231,
+      "seed_values": [
+        0.534290296380702,
+        0.508923848999783,
+        0.5282682980397594
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "clean_35",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "correlated_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/clean_clip_sensitivity/metrics/D/frame_average_precision",
+      "mean": 0.6074218592840154,
+      "sample_sd": 0.014927135291494196,
+      "seed_values": [
+        0.6184483551229816,
+        0.6133816955246663,
+        0.5904355272043983
+      ]
+    },
+    {
+      "study": "ped2_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped2_transfer/metrics/frame_roc_auc/B",
+      "mean": 0.4438590668526167,
+      "sample_sd": 0.08072705019070851,
+      "seed_values": [
+        0.44805523520892565,
+        0.36111576731212786,
+        0.5224061980367968
+      ]
+    },
+    {
+      "study": "ped2_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped2_transfer/metrics/frame_roc_auc/D",
+      "mean": 0.5028322739544779,
+      "sample_sd": 0.02658918936179945,
+      "seed_values": [
+        0.4761254224105562,
+        0.503069181462211,
+        0.5293022179906667
+      ]
+    },
+    {
+      "study": "ped2_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped2_transfer/metrics/frame_average_precision/B",
+      "mean": 0.8221743916298139,
+      "sample_sd": 0.04033800923805209,
+      "seed_values": [
+        0.8218552205459579,
+        0.7819969149751267,
+        0.862671039368357
+      ]
+    },
+    {
+      "study": "ped2_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped2_transfer/metrics/frame_average_precision/D",
+      "mean": 0.8604251911937452,
+      "sample_sd": 0.021087581836422776,
+      "seed_values": [
+        0.8369126226760157,
+        0.8666991904379344,
+        0.8776637604672854
+      ]
+    },
+    {
+      "study": "avenue_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/avenue_transfer/metrics/frame_roc_auc/B",
+      "mean": 0.6336441214944112,
+      "sample_sd": 0.01657676524686564,
+      "seed_values": [
+        0.6427564737763847,
+        0.6145101223689524,
+        0.6436657683378966
+      ]
+    },
+    {
+      "study": "avenue_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/avenue_transfer/metrics/frame_roc_auc/D",
+      "mean": 0.5873272516651917,
+      "sample_sd": 0.03964343691122426,
+      "seed_values": [
+        0.6223331666966099,
+        0.54427940180788,
+        0.5953691864910853
+      ]
+    },
+    {
+      "study": "avenue_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/avenue_transfer/metrics/frame_average_precision/B",
+      "mean": 0.4482035356175736,
+      "sample_sd": 0.03321796212302423,
+      "seed_values": [
+        0.4653934268574707,
+        0.40991324125447914,
+        0.4693039387407708
+      ]
+    },
+    {
+      "study": "avenue_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/avenue_transfer/metrics/frame_average_precision/D",
+      "mean": 0.39308738321440523,
+      "sample_sd": 0.028084052585423774,
+      "seed_values": [
+        0.41992270343408816,
+        0.3954371959886741,
+        0.3639022502204534
+      ]
+    },
+    {
+      "study": "shanghaitech_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/shanghaitech_transfer/metrics/frame_roc_auc/B",
+      "mean": 0.5153825885965277,
+      "sample_sd": 0.017699759070556657,
+      "seed_values": [
+        0.5298369168578321,
+        0.49564200099179795,
+        0.5206688479399532
+      ]
+    },
+    {
+      "study": "shanghaitech_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/shanghaitech_transfer/metrics/frame_roc_auc/D",
+      "mean": 0.5172053626713861,
+      "sample_sd": 0.032621340951494195,
+      "seed_values": [
+        0.48561350518758134,
+        0.5507669265276282,
+        0.5152356562989486
+      ]
+    },
+    {
+      "study": "shanghaitech_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/shanghaitech_transfer/metrics/frame_average_precision/B",
+      "mean": 0.4918041949968635,
+      "sample_sd": 0.023779151324799647,
+      "seed_values": [
+        0.506231795444845,
+        0.46435845723064084,
+        0.5048223323151048
+      ]
+    },
+    {
+      "study": "shanghaitech_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/shanghaitech_transfer/metrics/frame_average_precision/D",
+      "mean": 0.4801620909599679,
+      "sample_sd": 0.02822355539625635,
+      "seed_values": [
+        0.44813086489509674,
+        0.5013805394492856,
+        0.4909748685355213
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_legacy",
+      "arm": "B",
+      "endpoint": "legacy_trapezoidal_pr_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/legacy_trapezoidal_pr_auc/B",
+      "mean": 0.5510205191720277,
+      "sample_sd": 0.01793338202735039,
+      "seed_values": [
+        0.5529448507485065,
+        0.5679141340143492,
+        0.5322025727532271
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_legacy",
+      "arm": "D",
+      "endpoint": "legacy_trapezoidal_pr_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/legacy_trapezoidal_pr_auc/D",
+      "mean": 0.5741715873730925,
+      "sample_sd": 0.010511733418037938,
+      "seed_values": [
+        0.57838793398547,
+        0.5622062666405376,
+        0.5819205614932698
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "arm": "B",
+      "endpoint": "native_roc_auc",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/native_roc_auc/B",
+      "mean": 0.7840201999151976,
+      "sample_sd": 0.015666883208267434,
+      "seed_values": [
+        0.781616380697181,
+        0.8007500671921288,
+        0.7696941518562825
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "arm": "D",
+      "endpoint": "native_roc_auc",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/native_roc_auc/D",
+      "mean": 0.7971018197210854,
+      "sample_sd": 0.004339918525079694,
+      "seed_values": [
+        0.794077351773694,
+        0.8020744493413412,
+        0.7951536580482214
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "arm": "B",
+      "endpoint": "native_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/native_average_precision/B",
+      "mean": 0.5502737910885008,
+      "sample_sd": 0.017869688844121726,
+      "seed_values": [
+        0.5521943244569266,
+        0.5671056418463268,
+        0.5315214069622493
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "arm": "D",
+      "endpoint": "native_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/native_average_precision/D",
+      "mean": 0.573292956510549,
+      "sample_sd": 0.010442916648481983,
+      "seed_values": [
+        0.5773861793100351,
+        0.5614234812991434,
+        0.5810692089224683
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "arm": "B",
+      "endpoint": "native_trapezoidal_pr_auc",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/native_trapezoidal_pr_auc/B",
+      "mean": 0.5502816225013422,
+      "sample_sd": 0.017879213185335956,
+      "seed_values": [
+        0.5521931551430829,
+        0.5671282660270731,
+        0.5315234463338708
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "arm": "D",
+      "endpoint": "native_trapezoidal_pr_auc",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/metrics/native_trapezoidal_pr_auc/D",
+      "mean": 0.5733412848103234,
+      "sample_sd": 0.010459287344607323,
+      "seed_values": [
+        0.5774650697951661,
+        0.5614487011007927,
+        0.5811100835350116
+      ]
+    },
+    {
+      "study": "ubnormal_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ubnormal_transfer/metrics/frame_roc_auc/B",
+      "mean": 0.5276376249571336,
+      "sample_sd": 0.004458063417582651,
+      "seed_values": [
+        0.5228092801423668,
+        0.5315976447688473,
+        0.5285059499601867
+      ]
+    },
+    {
+      "study": "ubnormal_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ubnormal_transfer/metrics/frame_roc_auc/D",
+      "mean": 0.5547436815392817,
+      "sample_sd": 0.008078992066352632,
+      "seed_values": [
+        0.5474001534868687,
+        0.5633978706392606,
+        0.5534330204917158
+      ]
+    },
+    {
+      "study": "ubnormal_transfer",
+      "view": "official_target",
+      "arm": "B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ubnormal_transfer/metrics/frame_average_precision/B",
+      "mean": 0.5930979523038431,
+      "sample_sd": 0.009315556391757558,
+      "seed_values": [
+        0.5838378542955566,
+        0.6024679938760935,
+        0.5929880087398792
+      ]
+    },
+    {
+      "study": "ubnormal_transfer",
+      "view": "official_target",
+      "arm": "D",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ubnormal_transfer/metrics/frame_average_precision/D",
+      "mean": 0.6042136569183417,
+      "sample_sd": 0.00760232283274213,
+      "seed_values": [
+        0.6121905626130985,
+        0.6033988524613733,
+        0.5970515556805536
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "official_290",
+      "arm": "primary_terminal",
+      "endpoint": "ROC_AUC",
+      "role": "descriptive_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/official_290/metrics/primary_terminal/ROC_AUC",
+      "mean": 0.7584088337459254,
+      "sample_sd": 0.03138931567682514,
+      "seed_values": [
+        0.7469528769776642,
+        0.7343566185519045,
+        0.7939170057082076
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "official_290",
+      "arm": "primary_terminal",
+      "endpoint": "average_precision",
+      "role": "descriptive_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/official_290/metrics/primary_terminal/average_precision",
+      "mean": 0.18083464167649402,
+      "sample_sd": 0.03187560282515582,
+      "seed_values": [
+        0.16291541492710007,
+        0.1619513019033129,
+        0.2176372081990691
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "official_290",
+      "arm": "secondary_validation_selected",
+      "endpoint": "ROC_AUC",
+      "role": "descriptive_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/official_290/metrics/secondary_validation_selected/ROC_AUC",
+      "mean": 0.7689751232797933,
+      "sample_sd": 0.030894664767723626,
+      "seed_values": [
+        0.779858233499106,
+        0.7341116589004152,
+        0.7929554774398588
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "official_290",
+      "arm": "secondary_validation_selected",
+      "endpoint": "average_precision",
+      "role": "descriptive_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/official_290/metrics/secondary_validation_selected/average_precision",
+      "mean": 0.18796602366083928,
+      "sample_sd": 0.03158456547171433,
+      "seed_values": [
+        0.20348734514806244,
+        0.1516238792170293,
+        0.20878684661742614
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "canonical_289",
+      "arm": "primary_terminal",
+      "endpoint": "ROC_AUC",
+      "role": "descriptive_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/canonical_289/metrics/primary_terminal/ROC_AUC",
+      "mean": 0.7583175478461447,
+      "sample_sd": 0.03137336464738882,
+      "seed_values": [
+        0.7468277901977005,
+        0.7343088199783528,
+        0.7938160333623803
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "canonical_289",
+      "arm": "primary_terminal",
+      "endpoint": "average_precision",
+      "role": "descriptive_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/canonical_289/metrics/primary_terminal/average_precision",
+      "mean": 0.18087345321102974,
+      "sample_sd": 0.03186522594222766,
+      "seed_values": [
+        0.162945857458893,
+        0.162010220931866,
+        0.21766428124233017
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "canonical_289",
+      "arm": "secondary_validation_selected",
+      "endpoint": "ROC_AUC",
+      "role": "descriptive_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/canonical_289/metrics/secondary_validation_selected/ROC_AUC",
+      "mean": 0.7688203764768872,
+      "sample_sd": 0.030919279125752524,
+      "seed_values": [
+        0.7796473194419462,
+        0.7339436261343986,
+        0.7928701838543168
+      ]
+    },
+    {
+      "study": "rtfm_native_i3d_three_seed",
+      "view": "canonical_289",
+      "arm": "secondary_validation_selected",
+      "endpoint": "average_precision",
+      "role": "descriptive_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/rtfm_native_i3d_three_seed/views/canonical_289/metrics/secondary_validation_selected/average_precision",
+      "mean": 0.18798866089084743,
+      "sample_sd": 0.03157797247378255,
+      "seed_values": [
+        0.20349193842568133,
+        0.15165547851897473,
+        0.20881856572788618
+      ]
+    }
+  ],
+  "contrast_rows": [
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "contrast": "D_minus_B",
+      "endpoint": "video_roc_auc",
+      "role": "development_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/matched_D_minus_B/video_roc_auc",
+      "mean": -0.006482800464281994,
+      "sample_sd": 0.006549237729294905,
+      "seed_values": [
+        -0.0063904716682494644,
+        -0.01307771446660344,
+        1.978474200692304e-05
+      ],
+      "conditional_95_interval": [
+        -0.01436421731560624,
+        0.0011610346101086704
+      ]
+    },
+    {
+      "study": "source_validation_fixed12",
+      "view": "validation_318",
+      "contrast": "D_minus_B",
+      "endpoint": "average_precision",
+      "role": "development_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_validation_fixed12/matched_D_minus_B/average_precision",
+      "mean": -0.007841738825341782,
+      "sample_sd": 0.006731449484040655,
+      "seed_values": [
+        -0.01027472023205489,
+        -0.013018436939948641,
+        -0.0002320593040218144
+      ],
+      "conditional_95_interval": [
+        -0.018749544445740125,
+        0.0028423315763544854
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "contrast": "D_minus_B",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/matched_D_minus_B/average_precision",
+      "mean": -0.009473835547196904,
+      "sample_sd": 0.00446834739082444,
+      "seed_values": [
+        -0.01462787023683565,
+        -0.006689277318241649,
+        -0.007104359086513412
+      ],
+      "conditional_95_interval": [
+        -0.02232573436610176,
+        0.002358271811930507
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "contrast": "D_minus_B",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/matched_D_minus_B/false_positive_rate",
+      "mean": 0.022222222222222223,
+      "sample_sd": 0.03790827135384885,
+      "seed_values": [
+        0.03333333333333334,
+        -0.020000000000000004,
+        0.05333333333333333
+      ],
+      "conditional_95_interval": [
+        -0.00447427293064877,
+        0.05298013245033112
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "contrast": "D_minus_B",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/matched_D_minus_B/recall",
+      "mean": -0.021428571428571425,
+      "sample_sd": 0.03273268353539886,
+      "seed_values": [
+        -0.014285714285714235,
+        -0.05714285714285716,
+        0.0071428571428571175
+      ],
+      "conditional_95_interval": [
+        -0.04999999999999993,
+        0.004761904761904745
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "contrast": "D_minus_B",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/matched_D_minus_B/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": -0.03475355054302424,
+      "sample_sd": 0.0170100184772611,
+      "seed_values": [
+        -0.0541353383458647,
+        -0.022305764411027607,
+        -0.02781954887218041
+      ],
+      "conditional_95_interval": [
+        -0.06403521138372248,
+        -0.004028107180703452
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "official_290",
+      "contrast": "D_minus_B",
+      "endpoint": "video_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/official_290/matched_D_minus_B/video_roc_auc",
+      "mean": -0.0076507936507936485,
+      "sample_sd": 0.0033542146409998716,
+      "seed_values": [
+        -0.01152380952380938,
+        -0.005690476190476246,
+        -0.00573809523809532
+      ],
+      "conditional_95_interval": [
+        -0.017009082141628554,
+        0.0008650793650793705
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "contrast": "D_minus_B",
+      "endpoint": "average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/matched_D_minus_B/average_precision",
+      "mean": -0.008609430777541172,
+      "sample_sd": 0.003766394264545211,
+      "seed_values": [
+        -0.012948593790764518,
+        -0.006693766608866336,
+        -0.006185931932992661
+      ],
+      "conditional_95_interval": [
+        -0.021085694591294564,
+        0.00283349850572033
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "contrast": "D_minus_B",
+      "endpoint": "false_positive_rate",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/matched_D_minus_B/false_positive_rate",
+      "mean": 0.01789709172259507,
+      "sample_sd": 0.03444027811709317,
+      "seed_values": [
+        0.026845637583892606,
+        -0.020134228187919462,
+        0.04697986577181207
+      ],
+      "conditional_95_interval": [
+        -0.006711409395973152,
+        0.04250559284116332
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "contrast": "D_minus_B",
+      "endpoint": "recall",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/matched_D_minus_B/recall",
+      "mean": -0.021428571428571425,
+      "sample_sd": 0.03273268353539886,
+      "seed_values": [
+        -0.014285714285714235,
+        -0.05714285714285716,
+        0.0071428571428571175
+      ],
+      "conditional_95_interval": [
+        -0.04999999999999993,
+        0.004761904761904745
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "contrast": "D_minus_B",
+      "endpoint": "standardized_partial_roc_auc_max_fpr_0_1",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/matched_D_minus_B/standardized_partial_roc_auc_max_fpr_0_1",
+      "mean": -0.032026374661485946,
+      "sample_sd": 0.013816341302583132,
+      "seed_values": [
+        -0.04783771509310186,
+        -0.02227885149114406,
+        -0.025962557400211916
+      ],
+      "conditional_95_interval": [
+        -0.060419715395872216,
+        -0.0021612336209652066
+      ]
+    },
+    {
+      "study": "source_sparse_fixed12_followup",
+      "view": "unique_content_289",
+      "contrast": "D_minus_B",
+      "endpoint": "video_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_sparse_fixed12_followup/views/unique_content_289/matched_D_minus_B/video_roc_auc",
+      "mean": -0.006871204857781994,
+      "sample_sd": 0.002804956610815906,
+      "seed_values": [
+        -0.010067114093959662,
+        -0.005728667305848534,
+        -0.004817833173537789
+      ],
+      "conditional_95_interval": [
+        -0.015556287951422297,
+        0.0012545941195272411
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/matched_D_minus_B/frame_average_precision",
+      "mean": -0.01149469863608583,
+      "sample_sd": 0.011850469434874755,
+      "seed_values": [
+        -0.023590004511504364,
+        -0.010988824082789839,
+        9.47326860367137e-05
+      ],
+      "conditional_95_interval": [
+        -0.03620839302758773,
+        0.0052434242267667755
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "official_290",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "followup_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/official_290/matched_D_minus_B/frame_roc_auc",
+      "mean": -0.01895002981643697,
+      "sample_sd": 0.005224391192373652,
+      "seed_values": [
+        -0.0226171610720588,
+        -0.012968166393568126,
+        -0.02126476198368399
+      ],
+      "conditional_95_interval": [
+        -0.0297190999636085,
+        -0.008997047090549649
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/matched_D_minus_B/frame_average_precision",
+      "mean": -0.011397794921675244,
+      "sample_sd": 0.011856188502649063,
+      "seed_values": [
+        -0.023458188291385407,
+        -0.010978247899402577,
+        0.00024305142576225292
+      ],
+      "conditional_95_interval": [
+        -0.036012793940015865,
+        0.005324924324652069
+      ]
+    },
+    {
+      "study": "source_dense_fixed12_followup",
+      "view": "canonical_289",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "secondary_or_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/source_dense_fixed12_followup/views/canonical_289/matched_D_minus_B/frame_roc_auc",
+      "mean": -0.01879043299156465,
+      "sample_sd": 0.005102586569364445,
+      "seed_values": [
+        -0.022398051399984187,
+        -0.012952369610647274,
+        -0.02102087796406249
+      ],
+      "conditional_95_interval": [
+        -0.029547982646703396,
+        -0.00890606654947462
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "observed_36",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "supplementary_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/matched_D_minus_B/frame_roc_auc",
+      "mean": -0.020858608462867096,
+      "sample_sd": 0.025248922106662568,
+      "seed_values": [
+        0.005557563021587386,
+        -0.02338271177220752,
+        -0.04475067663798116
+      ],
+      "conditional_95_interval": [
+        -0.05405126693780958,
+        0.014361772886546687
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "observed_36",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/matched_D_minus_B/frame_average_precision",
+      "mean": -0.02286839074886367,
+      "sample_sd": 0.045399943919945084,
+      "seed_values": [
+        -0.002019798024698538,
+        0.00836252917705993,
+        -0.07494790339895241
+      ],
+      "conditional_95_interval": [
+        -0.056259991881169175,
+        0.009732641909214612
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "clean_35",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "correlated_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/clean_clip_sensitivity/matched_D_minus_B/frame_roc_auc",
+      "mean": -0.012502698162316786,
+      "sample_sd": 0.025909303217512974,
+      "seed_values": [
+        0.016700555474272738,
+        -0.021476761032081626,
+        -0.03273188892914147
+      ],
+      "conditional_95_interval": [
+        -0.04292260581591457,
+        0.020482016793043976
+      ]
+    },
+    {
+      "study": "ped1_supplementary",
+      "view": "clean_35",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "correlated_sensitivity",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped1_supplementary/clean_clip_sensitivity/matched_D_minus_B/frame_average_precision",
+      "mean": -0.01883159648431713,
+      "sample_sd": 0.0424146659823957,
+      "seed_values": [
+        0.0048823056392728326,
+        0.006422664034120507,
+        -0.06779975912634473
+      ],
+      "conditional_95_interval": [
+        -0.05061213291014132,
+        0.0124442617446477
+      ]
+    },
+    {
+      "study": "ped2_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped2_transfer/matched_D_minus_B/frame_roc_auc",
+      "mean": 0.058973207101861214,
+      "sample_sd": 0.07263864268406571,
+      "seed_values": [
+        0.02807018720163057,
+        0.14195341415008317,
+        0.006896019953869903
+      ],
+      "conditional_95_interval": [
+        -0.024181910128509843,
+        0.11865384686316287
+      ]
+    },
+    {
+      "study": "ped2_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ped2_transfer/matched_D_minus_B/frame_average_precision",
+      "mean": 0.03825079956393133,
+      "sample_sd": 0.040228171171417526,
+      "seed_values": [
+        0.015057402130057795,
+        0.08470227546280773,
+        0.014992721098928463
+      ],
+      "conditional_95_interval": [
+        0.0013516157347821874,
+        0.08137499580288078
+      ]
+    },
+    {
+      "study": "avenue_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/avenue_transfer/matched_D_minus_B/frame_roc_auc",
+      "mean": -0.04631686982921949,
+      "sample_sd": 0.02496265318788618,
+      "seed_values": [
+        -0.0204233070797748,
+        -0.07023072056107238,
+        -0.04829658184681129
+      ],
+      "conditional_95_interval": [
+        -0.09321638298699393,
+        0.00804791625577782
+      ]
+    },
+    {
+      "study": "avenue_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/avenue_transfer/matched_D_minus_B/frame_average_precision",
+      "mean": -0.05511615240316833,
+      "sample_sd": 0.04622384531240105,
+      "seed_values": [
+        -0.04547072342338254,
+        -0.014476045265805038,
+        -0.1054016885203174
+      ],
+      "conditional_95_interval": [
+        -0.09838149946649366,
+        -0.011951416958178454
+      ]
+    },
+    {
+      "study": "shanghaitech_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/shanghaitech_transfer/matched_D_minus_B/frame_roc_auc",
+      "mean": 0.0018227740748583132,
+      "sample_sd": 0.05007004898395471,
+      "seed_values": [
+        -0.044223411670250734,
+        0.055124925535830205,
+        -0.005433191641004531
+      ],
+      "conditional_95_interval": [
+        -0.03577649913132194,
+        0.03923307060739391
+      ]
+    },
+    {
+      "study": "shanghaitech_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/shanghaitech_transfer/matched_D_minus_B/frame_average_precision",
+      "mean": -0.01164210403689564,
+      "sample_sd": 0.047599838216426396,
+      "seed_values": [
+        -0.05810093054974824,
+        0.03702208221864478,
+        -0.013847463779583458
+      ],
+      "conditional_95_interval": [
+        -0.04341779928077911,
+        0.02110327205941882
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_legacy",
+      "contrast": "D_minus_B",
+      "endpoint": "legacy_trapezoidal_pr_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/matched_D_minus_B/legacy_trapezoidal_pr_auc",
+      "mean": 0.02315106820106483,
+      "sample_sd": 0.027783923070401815,
+      "seed_values": [
+        0.025443083236963426,
+        -0.00570786737381157,
+        0.04971798874004263
+      ],
+      "conditional_95_interval": [
+        0.011306646502352977,
+        0.033745757735764416
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "contrast": "D_minus_B",
+      "endpoint": "native_roc_auc",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/matched_D_minus_B/native_roc_auc",
+      "mean": 0.013081619805888067,
+      "sample_sd": 0.012079526347229188,
+      "seed_values": [
+        0.012460971076513006,
+        0.0013243821492123775,
+        0.02545950619193882
+      ],
+      "conditional_95_interval": [
+        0.004695480257822989,
+        0.02246692880398999
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "contrast": "D_minus_B",
+      "endpoint": "native_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/matched_D_minus_B/native_average_precision",
+      "mean": 0.023019165422048033,
+      "sample_sd": 0.02767901053443115,
+      "seed_values": [
+        0.025191854853108486,
+        -0.005682160547183401,
+        0.04954780196021902
+      ],
+      "conditional_95_interval": [
+        0.01122479077536289,
+        0.03360554216734859
+      ]
+    },
+    {
+      "study": "xd_source_screened737_transfer",
+      "view": "screened737_native",
+      "contrast": "D_minus_B",
+      "endpoint": "native_trapezoidal_pr_auc",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/xd_source_screened737_transfer/matched_D_minus_B/native_trapezoidal_pr_auc",
+      "mean": 0.023059662308981193,
+      "sample_sd": 0.027699437173332845,
+      "seed_values": [
+        0.025271914652083227,
+        -0.0056795649262804115,
+        0.04958663720114076
+      ],
+      "conditional_95_interval": [
+        0.01127147242148496,
+        0.033647014252056726
+      ]
+    },
+    {
+      "study": "ubnormal_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_roc_auc",
+      "role": "transfer_primary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ubnormal_transfer/matched_D_minus_B/frame_roc_auc",
+      "mean": 0.02710605658214808,
+      "sample_sd": 0.004068743800893669,
+      "seed_values": [
+        0.02459087334450183,
+        0.03180022587041331,
+        0.024927070531529094
+      ],
+      "conditional_95_interval": [
+        0.0060070530924674435,
+        0.047861088517111926
+      ]
+    },
+    {
+      "study": "ubnormal_transfer",
+      "view": "official_target",
+      "contrast": "D_minus_B",
+      "endpoint": "frame_average_precision",
+      "role": "transfer_secondary",
+      "ledger_pointer": "/all_aggregate_studies_unwrapped/ubnormal_transfer/matched_D_minus_B/frame_average_precision",
+      "mean": 0.011115704614498659,
+      "sample_sd": 0.015009635457833435,
+      "seed_values": [
+        0.028352708317541886,
+        0.000930858585279748,
+        0.004063546940674345
+      ],
+      "conditional_95_interval": [
+        -0.01074251732560137,
+        0.03526806100684753
+      ]
+    }
+  ],
+  "units": "Stored rates and contrasts are fractions; rendered percentages/pp multiply by 100.",
+  "source_ledger_sha256": "42eaef9c337168688a454407525651202336c6749369c263aab6445325987e06",
+  "no_training_inference_or_metric_recomputation": true
+}

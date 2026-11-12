@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "joint-vad-captioning"
+version = "0.1.0"
+description = "Research implementation of joint surveillance anomaly detection and caption generation"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch==2.10.0", "torchvision==0.25.0", "av==16.1.0",
+  "numpy==2.4.6", "scipy==1.17.1", "scikit-learn==1.9.1",
+  "PyYAML==6.0.3", "tensorboard==2.21.0", "Pillow==12.3.0"
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib==3.11.2"]
+
+[project.scripts]
+jvc = "release_tools.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vad", "release_tools", "scripts"]
+
+[tool.setuptools.package-data]
+release_tools = ["resources/**/*"]

@@ -1,0 +1,13 @@
+# Data and split restoration
+
+The release contains membership and supervision metadata, not surveillance media or caption text. Acquire datasets from their original publishers. UCA source: https://github.com/Xuange923/Surveillance-Video-Understanding at commit `e478cb5b2277c6b7cf6a1dc4691021592003e216`.
+
+The restoration command expects `--data-root` to contain the same `UCF-Crime/` relative video paths recorded in `data_specs/ucf_aligned_v1/assignments/all_videos.jsonl`. Place the unmodified source videos accordingly; do not re-encode them. `--uca-json-root` must contain `UCFCrime_Train.json`, `UCFCrime_Val.json` and `UCFCrime_Test.json` from the recorded UCA revision. Exact source hashes are provided in `recipe_manifest.json`. Annotations from all original UCA partitions are mapped by the custom parent-video assignment, not by their original UCA split name.
+
+The public recipe replaces each local media prefix by `@DATA_ROOT@/`. Caption records contain an exact annotation ID, video ID, source caption index, reviewed interval, assignment/use fields and a SHA-256 text identity. `prepare-data` restores caption strings from the local original UCA JSON, verifies every text hash and creates a new local package registry. It then invokes the unchanged `DatasetBundle` checks: file sizes, memberships, parent IDs, content groups, exact-content duplicate checks, caption assignments and normal-only reconstruction membership. It never draws a new random split.
+
+Expected detection videos: 1272 training, 318 validation, 290 official test. Expected active caption records: 17020 training and 4109 validation. Validation/test targets are not supplied to detector input. Reconstruction uses only normal training clips. Reference caption intervals are not anomaly intervals. Exact-byte screening does not establish camera/event independence or rule out every edited overlap or pretraining exposure.
+
+The original registry hash cannot remain identical after absolute-path relocation; do not disable integrity checks or overwrite the archived registry to force equality. New runs use the restored local registry and therefore new provenance. Archived checkpoints cannot be resumed against a different registry as if the original training were unchanged. Prediction on new sanitized inputs is a distinct operation.
+
+The recipe excludes raw test temporal annotations and caption benchmark reference text. Dense scoring reads the original six-column UCF temporal annotation file separately, after complete predictions. External datasets keep their own native references and access conditions; see `evaluation.md` for the available adapter modules.

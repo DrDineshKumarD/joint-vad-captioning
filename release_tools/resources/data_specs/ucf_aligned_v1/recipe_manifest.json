@@ -1,0 +1,80 @@
+{
+  "schema": "jvc_split_recipe_v1",
+  "protocol": "ucf_aligned_v1",
+  "original_package_registry_sha256": "4599964123ea7f5c4e62e77d783d071b768f3aca955763d98f0ee8f79b64fb5a",
+  "files": {
+    "protocol.json": {
+      "research_sha256": "1592b4a2940ef09664e97da5208bafb200b3f0e92a77966462e9aeb429be618d",
+      "recipe_sha256": "1592b4a2940ef09664e97da5208bafb200b3f0e92a77966462e9aeb429be618d"
+    },
+    "summary.json": {
+      "research_sha256": "df1a9fd1c62b5bbb0fda3d18897ddb8ba89bd4e8dbed71d986b27b097dbe952b",
+      "recipe_sha256": "df1a9fd1c62b5bbb0fda3d18897ddb8ba89bd4e8dbed71d986b27b097dbe952b"
+    },
+    "assignments/all_videos.jsonl": {
+      "research_sha256": "556ac4355a26c04beed57b3f43569b199a9fd054e3a50aa636e4aa741a9f35f7",
+      "recipe_sha256": "789a772d8a5fab07b96aec7f0292afec10b8b8f70965fc8487a713ec0e64fda6"
+    },
+    "audit/exact_content_duplicate_groups.json": {
+      "research_sha256": "816984d1787133bef70c3cf3a2fa53b89e334b21036404120fa938c2c4e9363f",
+      "recipe_sha256": "aa8708d256afd40a29d41fe1e2503abb828ccca6eee0fa658900aefb390c08f2"
+    },
+    "detection/train.jsonl": {
+      "research_sha256": "1869134a5f380d9537ca9a3638b2b07459a458d4b8fa95556371323289aee390",
+      "recipe_sha256": "b0aa6e5688aadef9795d6bfb5c69123e9dd67de45419c7e3760fa3c3308d9033"
+    },
+    "detection/val.jsonl": {
+      "research_sha256": "1583a08931776916600c466a8b579cb6b7f4c0087c29da6682dc11618aec5a49",
+      "recipe_sha256": "ed6c75e3c54c8cbbdb02ef2a8fd1521adca372c965002f724e2ff8e2376e8459"
+    },
+    "reconstruction/train_normal.jsonl": {
+      "research_sha256": "c3a96aa0265efcf9acc1e1ed7e0add6d56357acfbc433788d7fc0e4706d33250",
+      "recipe_sha256": "6505eb1d90469ba5795c5c9d8539b052f319d43051e1accc90754a7b119791eb"
+    },
+    "reconstruction/val_normal.jsonl": {
+      "research_sha256": "d9719130d94937c399a152c424d6dfe33f3152ce48f1fb45e7c688bbd566a77b",
+      "recipe_sha256": "d586e30c1b8b526e92ef7f799cdf2002e20a24018f3a393ef036f4ec9205f4a3"
+    },
+    "inputs/train.jsonl": {
+      "research_sha256": "a811054cbc838c63665f0cc79ab2ca1421fac474298c91ec22b78d290776c0f0",
+      "recipe_sha256": "a63ebce4f86ec695bd3c66a2adc319013f2f9d1e39db58a48e6f8da03098fbc8"
+    },
+    "inputs/val.jsonl": {
+      "research_sha256": "b2aebc8871f47ad60413da21b70f4c18e6fbd2265cc00c010efb3bb5e8755e13",
+      "recipe_sha256": "b4aefc61ff0657794500761df937756eb814eaa218147c2ce4b4faf6ee573caf"
+    },
+    "inputs/test.jsonl": {
+      "research_sha256": "5fab9c1e9576df3f8bedfb1dd3bda0e3a95a4e589cb92fb82d565cc7471d0686",
+      "recipe_sha256": "1f6e76fb00e87c4b5cc7b5fac8d07efbded7abcf6c3ed91dfc6362c143ce16e9"
+    },
+    "inputs/test_unique_content.jsonl": {
+      "research_sha256": "bc54f9356e03bc92f565cab0256261abcc6370016ada417ff4bea28afd4985bc",
+      "recipe_sha256": "b3cdf98ebe5e49773a5a3f5e605d1bf1ae8540fb5dafd7cdf36dd0a03032bc61"
+    },
+    "captions/train_supervision.jsonl": {
+      "research_sha256": "2d563579fabd557fadd87ffb842c2c4e3abedd44cd432a7f0d190b77d2c2f46a",
+      "recipe_sha256": "29dc7ed8cb68efc3864069e736527e2f4da2d3d1d8b77d259eaffb16c2cee33e"
+    },
+    "captions/val_references.jsonl": {
+      "research_sha256": "4e173291da6f0761b5ff4d823c064ae6687c495358562614a306e76354fd21e3",
+      "recipe_sha256": "648fcd07df6f741aa4703214c9fd25fc523df40b5eb818dc5f84d237d0b96e76"
+    }
+  },
+  "uca_json_sha256": {
+    "UCFCrime_Test.json": "8912bc02c1871e177ffc7f45ed54395c0e34e1a8007a474b91309ce8a816f981",
+    "UCFCrime_Train.json": "0df6a6e5e1e1b17b87e229edb865c9dea3e23505fd29256a894660687ff4eba2",
+    "UCFCrime_Val.json": "f93720c911d0bfb3e8da168c7da43538227f0edcf90258a407856913fcacf559"
+  },
+  "caption_text_included": false,
+  "video_payload_included": false,
+  "reconstruction": "Fill exact annotation text from locally acquired UCA JSON and replace @DATA_ROOT@ paths. Recompute a new local package registry; do not claim identical byte hashes after relocation.",
+  "expected_detection_counts": {
+    "train": 1272,
+    "val": 318,
+    "test": 290
+  },
+  "expected_caption_counts": {
+    "train": 17020,
+    "val": 4109
+  }
+}

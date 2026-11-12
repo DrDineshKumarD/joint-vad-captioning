@@ -1,0 +1,485 @@
+[
+  {
+    "sha256": "05a97240ca75d8163a666450ec7274b9c7131f24980fca20d370c6b912c7d0b7",
+    "videos": [
+      {
+        "video_id": "Normal_Videos349_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos349_x264.mp4",
+        "video_bytes": 34261649,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 12
+      },
+      {
+        "video_id": "Normal_Videos616_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos616_x264.mp4",
+        "video_bytes": 34261649,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 10
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "07f6d40d508bd3c7aa9ca25dc11a7431c19526dba47eedc85dc70ec7a20e3312",
+    "videos": [
+      {
+        "video_id": "Normal_Videos358_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos358_x264.mp4",
+        "video_bytes": 14450598,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 5
+      },
+      {
+        "video_id": "Normal_Videos618_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos618_x264.mp4",
+        "video_bytes": 14450598,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 4
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "20e3834bbf548bd409e253522f2f92a5ed58c3bbd8e4675a73aa3cfce113e0d4",
+    "videos": [
+      {
+        "video_id": "Normal_Videos363_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos363_x264.mp4",
+        "video_bytes": 27720236,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 9
+      },
+      {
+        "video_id": "Normal_Videos_621_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_621_x264.mp4",
+        "video_bytes": 27720236,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 7
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": false
+  },
+  {
+    "sha256": "29f926b752ed9bdf2108def4542aabd43d18587fa600bb100ac0cea794f40e0a",
+    "videos": [
+      {
+        "video_id": "Normal_Videos221_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos221_x264.mp4",
+        "video_bytes": 12944268,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 6
+      },
+      {
+        "video_id": "Normal_Videos_597_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_597_x264.mp4",
+        "video_bytes": 12944268,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 8
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": false
+  },
+  {
+    "sha256": "3a2c91e7a775f25e4e408c9dc9a418b21dff79ea0213f224559895912531380b",
+    "videos": [
+      {
+        "video_id": "Normal_Videos654_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos654_x264.mp4",
+        "video_bytes": 21833751,
+        "ucf_split": "train",
+        "uca_split": "val",
+        "caption_count": 12
+      },
+      {
+        "video_id": "Normal_Videos_894_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_894_x264.mp4",
+        "video_bytes": 21833751,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 4
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "4ea6f0a2a1aeb53af12e79c720efc3c08b01786292e1737a55440fb3137ab2c6",
+    "videos": [
+      {
+        "video_id": "Assault050_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Anomaly-Videos-Part-1/Assault/Assault050_x264.mp4",
+        "video_bytes": 4371386,
+        "ucf_split": "train",
+        "uca_split": "val",
+        "caption_count": 2
+      },
+      {
+        "video_id": "Robbery138_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Anomaly-Videos-Part-3/Robbery/Robbery138_x264.mp4",
+        "video_bytes": 4371386,
+        "ucf_split": "train",
+        "uca_split": "val",
+        "caption_count": 2
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": false
+  },
+  {
+    "sha256": "63b4e2a96237e88c1c3b82bdc4913b6e22539bcf7a4418c9efdf631802c4ade0",
+    "videos": [
+      {
+        "video_id": "Normal_Videos207_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos207_x264.mp4",
+        "video_bytes": 13251173,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 5
+      },
+      {
+        "video_id": "Normal_Videos593_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos593_x264.mp4",
+        "video_bytes": 13251173,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 6
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "6e4f898a010492bfa9919e76c4fd084b308d9cb8e794b9b403f3eddd717283d2",
+    "videos": [
+      {
+        "video_id": "Normal_Videos035_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos035_x264.mp4",
+        "video_bytes": 160723603,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 28
+      },
+      {
+        "video_id": "Normal_Videos579_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos579_x264.mp4",
+        "video_bytes": 160723603,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 10
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "73684bf2ee4e9c825c0a019e245a7bf94208ac8c9e2a3a20e995e3ceddbefa93",
+    "videos": [
+      {
+        "video_id": "Normal_Videos594_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos594_x264.mp4",
+        "video_bytes": 13371912,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 5
+      },
+      {
+        "video_id": "Normal_Videos_217_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_217_x264.mp4",
+        "video_bytes": 13371912,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 3
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "7de1101967d8cf534d34b303478e04f500e9205240963f686c9420501d1ac94c",
+    "videos": [
+      {
+        "video_id": "Normal_Videos380_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos380_x264.mp4",
+        "video_bytes": 21064081,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 9
+      },
+      {
+        "video_id": "Normal_Videos625_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos625_x264.mp4",
+        "video_bytes": 21064081,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 5
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "8e160f39416f3d8d7c111a5b95df2070def4244d4d15d29670ae12d513d93ada",
+    "videos": [
+      {
+        "video_id": "Normal_Videos592_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos592_x264.mp4",
+        "video_bytes": 20125486,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 6
+      },
+      {
+        "video_id": "Normal_Videos_203_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_203_x264.mp4",
+        "video_bytes": 20125486,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 3
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "9655db1270be2e0add48e627caeb2cc1767b7ca13c2ef84baf9e7898a9f7e8a9",
+    "videos": [
+      {
+        "video_id": "Normal_Videos_936_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_936_x264.mp4",
+        "video_bytes": 9998888,
+        "ucf_split": "test",
+        "uca_split": "val",
+        "caption_count": 5
+      },
+      {
+        "video_id": "Normal_Videos_937_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_937_x264.mp4",
+        "video_bytes": 9998888,
+        "ucf_split": "test",
+        "uca_split": null,
+        "caption_count": 0
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": false
+  },
+  {
+    "sha256": "9dea903a115afd7a51ab2f6014e101211dc52e4c6c53a3b17ebd13ee173ce18e",
+    "videos": [
+      {
+        "video_id": "Normal_Videos188_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos188_x264.mp4",
+        "video_bytes": 74488897,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 8
+      },
+      {
+        "video_id": "Normal_Videos590_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos590_x264.mp4",
+        "video_bytes": 74488897,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 17
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "abcb341207d36594c460eff6be0112e2e4d64296af3e144e7dbf6eee82d334a7",
+    "videos": [
+      {
+        "video_id": "Normal_Videos220_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos220_x264.mp4",
+        "video_bytes": 16352604,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 9
+      },
+      {
+        "video_id": "Normal_Videos596_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos596_x264.mp4",
+        "video_bytes": 16352604,
+        "ucf_split": "train",
+        "uca_split": null,
+        "caption_count": 0
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": false
+  },
+  {
+    "sha256": "afe1e2b7aa7e1b7638c2c7820e7560eb09d7a77d6f301a64119a74ab07f0fbaf",
+    "videos": [
+      {
+        "video_id": "Normal_Videos186_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos186_x264.mp4",
+        "video_bytes": 44122356,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 8
+      },
+      {
+        "video_id": "Normal_Videos587_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos587_x264.mp4",
+        "video_bytes": 44122356,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 7
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "b271be82aed734e1e7e79e71dd3ffe8d046870753e1d6ff8a21966e952bd896a",
+    "videos": [
+      {
+        "video_id": "Normal_Videos219_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos219_x264.mp4",
+        "video_bytes": 12938736,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 9
+      },
+      {
+        "video_id": "Normal_Videos595_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos595_x264.mp4",
+        "video_bytes": 12938736,
+        "ucf_split": "train",
+        "uca_split": null,
+        "caption_count": 0
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": false
+  },
+  {
+    "sha256": "b9581d4fe5d9ed70a8b91dde49a87f70facd3747d1c14a7abd255e66dcae8b54",
+    "videos": [
+      {
+        "video_id": "Normal_Videos764_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos764_x264.mp4",
+        "video_bytes": 21361021,
+        "ucf_split": "train",
+        "uca_split": "val",
+        "caption_count": 6
+      },
+      {
+        "video_id": "Normal_Videos_641_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_641_x264.mp4",
+        "video_bytes": 21361021,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 9
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "c6001f1ed0f850edf0bc1f7591c447a53716cbc3d21b967afa9bd6a82d7eb43b",
+    "videos": [
+      {
+        "video_id": "Normal_Videos273_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos273_x264.mp4",
+        "video_bytes": 25711822,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 2
+      },
+      {
+        "video_id": "Normal_Videos605_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos605_x264.mp4",
+        "video_bytes": 25711822,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 3
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "d04890007014b11f27dd6a8f5c39300d65a94bc05c5a5822dca9c065fb36d2c5",
+    "videos": [
+      {
+        "video_id": "Normal_Videos267_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos267_x264.mp4",
+        "video_bytes": 27878386,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 5
+      },
+      {
+        "video_id": "Normal_Videos_603_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_603_x264.mp4",
+        "video_bytes": 27878386,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 6
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": false
+  },
+  {
+    "sha256": "d70459faca630e131f95319b8e1ec9bd6642a928abbf8575d46e952b1b643562",
+    "videos": [
+      {
+        "video_id": "Normal_Videos127_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos127_x264.mp4",
+        "video_bytes": 6734545,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 3
+      },
+      {
+        "video_id": "Normal_Videos585_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-2/Normal_Videos585_x264.mp4",
+        "video_bytes": 6734545,
+        "ucf_split": "train",
+        "uca_split": "test",
+        "caption_count": 2
+      }
+    ],
+    "cross_ucf_split": false,
+    "cross_uca_split": true
+  },
+  {
+    "sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3",
+    "videos": [
+      {
+        "video_id": "Normal_Videos447_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Training-Normal-Videos-Part-1/Normal_Videos447_x264.mp4",
+        "video_bytes": 116338367,
+        "ucf_split": "train",
+        "uca_split": "train",
+        "caption_count": 25
+      },
+      {
+        "video_id": "Normal_Videos_634_x264",
+        "video_path": "@DATA_ROOT@/UCF-Crime/Testing_Normal_Videos_Anomaly/Normal_Videos_634_x264.mp4",
+        "video_bytes": 116338367,
+        "ucf_split": "test",
+        "uca_split": "train",
+        "caption_count": 7
+      }
+    ],
+    "cross_ucf_split": true,
+    "cross_uca_split": false
+  }
+]

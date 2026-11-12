@@ -1,0 +1,69 @@
+{
+  "status": "PREPARED_FOR_GITHUB_AUTHOR_REVIEW_NOT_PUBLISHED",
+  "date": "2026-11-11",
+  "cpu_tests": {
+    "run": 279,
+    "passed": 278,
+    "skipped": 1,
+    "failed": 0,
+    "skip_reason": "Preserved historical v1 source snapshot is not distributed."
+  },
+  "syntax_files": 106,
+  "installed_package_check": {
+    "wheel_build": "pass",
+    "temporary_install_outside_checkout": "pass",
+    "commands": [
+      "verify-results",
+      "inspect-config --seed 43 --arm D",
+      "--help"
+    ],
+    "vad_module_imports": 51,
+    "dependency_download_or_fresh_environment_install": false
+  },
+  "saved_results": {
+    "hash_verification": "pass",
+    "metric_rows": 104,
+    "paired_contrast_rows": 32,
+    "new_model_inference_or_metric_recomputation": false
+  },
+  "real_data_restoration": {
+    "manifest_record_files_equal_original": 14,
+    "caption_records_recovered": 21129,
+    "original_data_modified": false,
+    "cross_split_sample_id_overlap": 0,
+    "cross_split_exact_content_overlap": 0,
+    "duplicate_media_hashes_checked": 42,
+    "guarded_paper_configs_validated": 12,
+    "scope": "Reviewed exact-byte duplicates and parent-video assignments; camera/event/re-encoded overlap is not established."
+  },
+  "core_research_files_byte_identical": [
+    "vad/model.py",
+    "vad/ablation_model.py",
+    "vad/train.py",
+    "vad/data.py",
+    "vad/tokenizer.py"
+  ],
+  "payload_review": {
+    "private_machine_paths_or_token_patterns": "none found in eligible release text",
+    "datasets_and_caption_text": "excluded; membership metadata and text hashes only",
+    "trained_weights_features_logs": "excluded",
+    "large_files": "Two identical 10812389-byte caption membership metadata copies (source and installed-package resources); no file approaches 100 MB."
+  },
+  "not_performed": [
+    "New research training",
+    "Full GPU study rerun",
+    "Cloud GitHub Actions execution",
+    "Fresh-download six-external-dataset end-to-end reproduction",
+    "GitHub remote creation or upload",
+    "Manuscript code URL update"
+  ],
+  "author_items_pending": [
+    "Original-code license decision",
+    "Final actual author/citation metadata",
+    "Actual repository URL after upload"
+  ],
+  "whitespace_check": {
+    "new_release_code_and_docs": "pass",
+    "preserved_source_and_generated_artifacts": "Full-tree check reports existing blank EOF lines, SVG path whitespace and archived CRLF result line endings; these bytes are retained intentionally."
+  }
+}

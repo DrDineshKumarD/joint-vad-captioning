@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the associated study. Author metadata will be finalized before public upload."
+type: software
+title: "Anomaly Detection and Caption Generation in Surveillance Videos: A Joint Learning Framework"
+authors:
+  - name: "Joint VAD Captioning contributors"
+version: 0.1.0
+abstract: "Research implementation with separate visual, soft semantic and reconstruction-error channels under shared supervision."
+keywords:
+  - video anomaly detection
+  - video captioning
+  - multitask learning
+  - surveillance
+repository-code: "https://github.com/DrDineshKumarD/joint-vad-captioning"

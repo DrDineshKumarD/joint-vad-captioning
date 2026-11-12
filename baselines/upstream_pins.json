@@ -1,0 +1,17 @@
+[
+  {
+    "name": "RTFM",
+    "url": "https://github.com/tianyu0207/RTFM.git",
+    "commit": "cf938f4c38c908ba19936ecfc60d54de7da0d8b9"
+  },
+  {
+    "name": "I3D_Feature_Extraction_resnet",
+    "url": "https://github.com/GowthamGottimukkala/I3D_Feature_Extraction_resnet.git",
+    "commit": "4cd6a1d9816096335ddeee3cd1ca67a82ba65f59"
+  },
+  {
+    "name": "pytorch-resnet3d",
+    "url": "https://github.com/Tushar-N/pytorch-resnet3d.git",
+    "commit": "8d3e1da2c2bb77831ea40113ea2914b8c7ba733b"
+  }
+]

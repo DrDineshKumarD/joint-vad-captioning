@@ -1,0 +1,573 @@
+{
+  "case_count": 24,
+  "caption_condition_records": 1296,
+  "soft_rollout_windows": 1152,
+  "soft_rollout_steps": 9216,
+  "soft_greedy_alignment": {
+    "interpretation": "Agreement compares hard-greedy token identities to argmax tokens along the actual soft-prefix path; the latter is not a generated hardcaption. Steps after greedy EOS are excluded.",
+    "models": [
+      {
+        "model_id": "s42-B",
+        "windows": 192,
+        "greedy_soft_top1_agreement_by_step": [
+          {
+            "step": 1,
+            "matched": 184,
+            "eligible": 192,
+            "fraction": 0.9583333333333334
+          },
+          {
+            "step": 2,
+            "matched": 164,
+            "eligible": 192,
+            "fraction": 0.8541666666666666
+          },
+          {
+            "step": 3,
+            "matched": 129,
+            "eligible": 192,
+            "fraction": 0.671875
+          },
+          {
+            "step": 4,
+            "matched": 67,
+            "eligible": 192,
+            "fraction": 0.3489583333333333
+          },
+          {
+            "step": 5,
+            "matched": 61,
+            "eligible": 192,
+            "fraction": 0.3177083333333333
+          },
+          {
+            "step": 6,
+            "matched": 71,
+            "eligible": 190,
+            "fraction": 0.3736842105263158
+          },
+          {
+            "step": 7,
+            "matched": 26,
+            "eligible": 187,
+            "fraction": 0.13903743315508021
+          },
+          {
+            "step": 8,
+            "matched": 40,
+            "eligible": 187,
+            "fraction": 0.21390374331550802
+          }
+        ],
+        "soft_EOS_survival_after8_mean": 0.9622924470653137,
+        "soft_EOS_survival_after8_min": 0.34394335746765137,
+        "soft_EOS_survival_after8_max": 0.9998992085456848,
+        "mean_top1_probability_by_step": [
+          0.508134612813592,
+          0.5512373518043509,
+          0.5126898062493032,
+          0.3496651192738985,
+          0.48216748439396423,
+          0.4268604622532924,
+          0.4342234428040683,
+          0.4549639115963752
+        ]
+      },
+      {
+        "model_id": "s42-D",
+        "windows": 192,
+        "greedy_soft_top1_agreement_by_step": [
+          {
+            "step": 1,
+            "matched": 189,
+            "eligible": 192,
+            "fraction": 0.984375
+          },
+          {
+            "step": 2,
+            "matched": 131,
+            "eligible": 192,
+            "fraction": 0.6822916666666666
+          },
+          {
+            "step": 3,
+            "matched": 104,
+            "eligible": 192,
+            "fraction": 0.5416666666666666
+          },
+          {
+            "step": 4,
+            "matched": 67,
+            "eligible": 192,
+            "fraction": 0.3489583333333333
+          },
+          {
+            "step": 5,
+            "matched": 52,
+            "eligible": 192,
+            "fraction": 0.2708333333333333
+          },
+          {
+            "step": 6,
+            "matched": 40,
+            "eligible": 192,
+            "fraction": 0.20833333333333334
+          },
+          {
+            "step": 7,
+            "matched": 22,
+            "eligible": 192,
+            "fraction": 0.11458333333333333
+          },
+          {
+            "step": 8,
+            "matched": 42,
+            "eligible": 190,
+            "fraction": 0.22105263157894736
+          }
+        ],
+        "soft_EOS_survival_after8_mean": 0.9882431427637736,
+        "soft_EOS_survival_after8_min": 0.5316982269287109,
+        "soft_EOS_survival_after8_max": 0.9998757839202881,
+        "mean_top1_probability_by_step": [
+          0.49747238603110117,
+          0.38379463731932145,
+          0.47331998239193734,
+          0.374913267713661,
+          0.48701106023509055,
+          0.49326943369427073,
+          0.4773159316973761,
+          0.7621190745267086
+        ]
+      },
+      {
+        "model_id": "s43-B",
+        "windows": 192,
+        "greedy_soft_top1_agreement_by_step": [
+          {
+            "step": 1,
+            "matched": 188,
+            "eligible": 192,
+            "fraction": 0.9791666666666666
+          },
+          {
+            "step": 2,
+            "matched": 145,
+            "eligible": 192,
+            "fraction": 0.7552083333333334
+          },
+          {
+            "step": 3,
+            "matched": 130,
+            "eligible": 192,
+            "fraction": 0.6770833333333334
+          },
+          {
+            "step": 4,
+            "matched": 88,
+            "eligible": 192,
+            "fraction": 0.4583333333333333
+          },
+          {
+            "step": 5,
+            "matched": 60,
+            "eligible": 192,
+            "fraction": 0.3125
+          },
+          {
+            "step": 6,
+            "matched": 46,
+            "eligible": 192,
+            "fraction": 0.23958333333333334
+          },
+          {
+            "step": 7,
+            "matched": 30,
+            "eligible": 188,
+            "fraction": 0.1595744680851064
+          },
+          {
+            "step": 8,
+            "matched": 28,
+            "eligible": 187,
+            "fraction": 0.1497326203208556
+          }
+        ],
+        "soft_EOS_survival_after8_mean": 0.9565162888417641,
+        "soft_EOS_survival_after8_min": 0.3859499394893646,
+        "soft_EOS_survival_after8_max": 0.9998008608818054,
+        "mean_top1_probability_by_step": [
+          0.5140723483636975,
+          0.5238205511122942,
+          0.5394183835402752,
+          0.34237135213334113,
+          0.46779516983466846,
+          0.42828078373956185,
+          0.452943512199757,
+          0.42162542048996937
+        ]
+      },
+      {
+        "model_id": "s43-D",
+        "windows": 192,
+        "greedy_soft_top1_agreement_by_step": [
+          {
+            "step": 1,
+            "matched": 190,
+            "eligible": 192,
+            "fraction": 0.9895833333333334
+          },
+          {
+            "step": 2,
+            "matched": 153,
+            "eligible": 192,
+            "fraction": 0.796875
+          },
+          {
+            "step": 3,
+            "matched": 109,
+            "eligible": 192,
+            "fraction": 0.5677083333333334
+          },
+          {
+            "step": 4,
+            "matched": 70,
+            "eligible": 192,
+            "fraction": 0.3645833333333333
+          },
+          {
+            "step": 5,
+            "matched": 69,
+            "eligible": 192,
+            "fraction": 0.359375
+          },
+          {
+            "step": 6,
+            "matched": 59,
+            "eligible": 192,
+            "fraction": 0.3072916666666667
+          },
+          {
+            "step": 7,
+            "matched": 30,
+            "eligible": 188,
+            "fraction": 0.1595744680851064
+          },
+          {
+            "step": 8,
+            "matched": 19,
+            "eligible": 187,
+            "fraction": 0.10160427807486631
+          }
+        ],
+        "soft_EOS_survival_after8_mean": 0.9843565238018831,
+        "soft_EOS_survival_after8_min": 0.7835621237754822,
+        "soft_EOS_survival_after8_max": 0.9998414516448975,
+        "mean_top1_probability_by_step": [
+          0.488199959974736,
+          0.4661316452935959,
+          0.46042463489963364,
+          0.3588813992294793,
+          0.4742170303167465,
+          0.39343740238109604,
+          0.41146556951571256,
+          0.3224697308226799
+        ]
+      },
+      {
+        "model_id": "s44-B",
+        "windows": 192,
+        "greedy_soft_top1_agreement_by_step": [
+          {
+            "step": 1,
+            "matched": 183,
+            "eligible": 192,
+            "fraction": 0.953125
+          },
+          {
+            "step": 2,
+            "matched": 159,
+            "eligible": 192,
+            "fraction": 0.828125
+          },
+          {
+            "step": 3,
+            "matched": 150,
+            "eligible": 192,
+            "fraction": 0.78125
+          },
+          {
+            "step": 4,
+            "matched": 82,
+            "eligible": 192,
+            "fraction": 0.4270833333333333
+          },
+          {
+            "step": 5,
+            "matched": 74,
+            "eligible": 192,
+            "fraction": 0.3854166666666667
+          },
+          {
+            "step": 6,
+            "matched": 62,
+            "eligible": 192,
+            "fraction": 0.3229166666666667
+          },
+          {
+            "step": 7,
+            "matched": 41,
+            "eligible": 187,
+            "fraction": 0.2192513368983957
+          },
+          {
+            "step": 8,
+            "matched": 47,
+            "eligible": 186,
+            "fraction": 0.25268817204301075
+          }
+        ],
+        "soft_EOS_survival_after8_mean": 0.9784791503722469,
+        "soft_EOS_survival_after8_min": 0.39662277698516846,
+        "soft_EOS_survival_after8_max": 0.999904453754425,
+        "mean_top1_probability_by_step": [
+          0.5131970343645662,
+          0.5820953146321699,
+          0.5109357225398222,
+          0.33352019859012216,
+          0.5223104210260013,
+          0.4786318161059171,
+          0.432766144319127,
+          0.4976089258367817
+        ]
+      },
+      {
+        "model_id": "s44-D",
+        "windows": 192,
+        "greedy_soft_top1_agreement_by_step": [
+          {
+            "step": 1,
+            "matched": 187,
+            "eligible": 192,
+            "fraction": 0.9739583333333334
+          },
+          {
+            "step": 2,
+            "matched": 147,
+            "eligible": 192,
+            "fraction": 0.765625
+          },
+          {
+            "step": 3,
+            "matched": 106,
+            "eligible": 192,
+            "fraction": 0.5520833333333334
+          },
+          {
+            "step": 4,
+            "matched": 73,
+            "eligible": 192,
+            "fraction": 0.3802083333333333
+          },
+          {
+            "step": 5,
+            "matched": 28,
+            "eligible": 192,
+            "fraction": 0.14583333333333334
+          },
+          {
+            "step": 6,
+            "matched": 11,
+            "eligible": 192,
+            "fraction": 0.057291666666666664
+          },
+          {
+            "step": 7,
+            "matched": 7,
+            "eligible": 186,
+            "fraction": 0.03763440860215054
+          },
+          {
+            "step": 8,
+            "matched": 13,
+            "eligible": 185,
+            "fraction": 0.07027027027027027
+          }
+        ],
+        "soft_EOS_survival_after8_mean": 0.9954848919684688,
+        "soft_EOS_survival_after8_min": 0.843557596206665,
+        "soft_EOS_survival_after8_max": 0.9998657703399658,
+        "mean_top1_probability_by_step": [
+          0.4770619211097558,
+          0.44506812196535367,
+          0.4186086948029697,
+          0.29528295050840825,
+          0.44651298904015374,
+          0.6553438279855376,
+          0.6439798032127632,
+          0.30081133235944435
+        ]
+      }
+    ]
+  },
+  "D_zero_semantic_head_interventions": {
+    "s42-D": {
+      "cases": 24,
+      "mean_score_change": 0.10053770166026273,
+      "mean_absolute_score_change": 0.3190841493148279,
+      "maximum_absolute_score_change": 0.8838417641818523,
+      "decisions_changed_at_original_frozen_threshold": 7,
+      "original_errors_corrected": 2,
+      "original_correct_decisions_broken": 5,
+      "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance.",
+      "by_review_group": {
+        "D_hurts_more": {
+          "cases": 6,
+          "mean_score_change": 0.1114313152890342,
+          "mean_absolute_score_change": 0.5184746630451021,
+          "maximum_absolute_score_change": 0.8193839862942696,
+          "decisions_changed_at_original_frozen_threshold": 2,
+          "original_errors_corrected": 2,
+          "original_correct_decisions_broken": 0,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "persistent_shared_error": {
+          "cases": 6,
+          "mean_score_change": 0.06696953044350569,
+          "mean_absolute_score_change": 0.10437422659015283,
+          "maximum_absolute_score_change": 0.2851687562651932,
+          "decisions_changed_at_original_frozen_threshold": 0,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 0,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "D_helps_more": {
+          "cases": 6,
+          "mean_score_change": 0.12395766392971079,
+          "mean_absolute_score_change": 0.5360915364387134,
+          "maximum_absolute_score_change": 0.8838417641818523,
+          "decisions_changed_at_original_frozen_threshold": 4,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 4,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "persistent_correct_control": {
+          "cases": 6,
+          "mean_score_change": 0.09979229697880025,
+          "mean_absolute_score_change": 0.11739617118534322,
+          "maximum_absolute_score_change": 0.38860380044206977,
+          "decisions_changed_at_original_frozen_threshold": 1,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 1,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        }
+      }
+    },
+    "s43-D": {
+      "cases": 24,
+      "mean_score_change": 0.08070224411252032,
+      "mean_absolute_score_change": 0.26771920434597024,
+      "maximum_absolute_score_change": 0.7648402452468872,
+      "decisions_changed_at_original_frozen_threshold": 5,
+      "original_errors_corrected": 3,
+      "original_correct_decisions_broken": 2,
+      "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance.",
+      "by_review_group": {
+        "D_hurts_more": {
+          "cases": 6,
+          "mean_score_change": -0.06530358052502076,
+          "mean_absolute_score_change": 0.4593219493205349,
+          "maximum_absolute_score_change": 0.6212906986474991,
+          "decisions_changed_at_original_frozen_threshold": 4,
+          "original_errors_corrected": 3,
+          "original_correct_decisions_broken": 1,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "persistent_shared_error": {
+          "cases": 6,
+          "mean_score_change": 0.03247660511018088,
+          "mean_absolute_score_change": 0.07231468074799825,
+          "maximum_absolute_score_change": 0.23884579353034496,
+          "decisions_changed_at_original_frozen_threshold": 0,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 0,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "D_helps_more": {
+          "cases": 6,
+          "mean_score_change": 0.28142033082743484,
+          "mean_absolute_score_change": 0.4389932509511709,
+          "maximum_absolute_score_change": 0.7648402452468872,
+          "decisions_changed_at_original_frozen_threshold": 1,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 1,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "persistent_correct_control": {
+          "cases": 6,
+          "mean_score_change": 0.07421562103748632,
+          "mean_absolute_score_change": 0.10024693636417699,
+          "maximum_absolute_score_change": 0.35416443832218647,
+          "decisions_changed_at_original_frozen_threshold": 0,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 0,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        }
+      }
+    },
+    "s44-D": {
+      "cases": 24,
+      "mean_score_change": 0.12798227624443825,
+      "mean_absolute_score_change": 0.30420408652571496,
+      "maximum_absolute_score_change": 0.8852755501866341,
+      "decisions_changed_at_original_frozen_threshold": 7,
+      "original_errors_corrected": 2,
+      "original_correct_decisions_broken": 5,
+      "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance.",
+      "by_review_group": {
+        "D_hurts_more": {
+          "cases": 6,
+          "mean_score_change": 0.29268893878906965,
+          "mean_absolute_score_change": 0.5068888195479909,
+          "maximum_absolute_score_change": 0.8852755501866341,
+          "decisions_changed_at_original_frozen_threshold": 4,
+          "original_errors_corrected": 2,
+          "original_correct_decisions_broken": 2,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "persistent_shared_error": {
+          "cases": 6,
+          "mean_score_change": -0.0047085154995632665,
+          "mean_absolute_score_change": 0.06449509968903537,
+          "maximum_absolute_score_change": 0.1542472243309021,
+          "decisions_changed_at_original_frozen_threshold": 0,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 0,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "D_helps_more": {
+          "cases": 6,
+          "mean_score_change": 0.17848803894594312,
+          "mean_absolute_score_change": 0.5829332202362517,
+          "maximum_absolute_score_change": 0.8782404744997621,
+          "decisions_changed_at_original_frozen_threshold": 3,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 3,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        },
+        "persistent_correct_control": {
+          "cases": 6,
+          "mean_score_change": 0.04546064274230351,
+          "mean_absolute_score_change": 0.06249920662958175,
+          "maximum_absolute_score_change": 0.16771741770207882,
+          "decisions_changed_at_original_frozen_threshold": 0,
+          "original_errors_corrected": 0,
+          "original_correct_decisions_broken": 0,
+          "limit": "Counts are conditional on the fixed targeted 24-case review, not validation-wide performance."
+        }
+      }
+    }
+  },
+  "human_ratings_completed": false,
+  "description": "Targeted validation diagnostics; no representative caption-quality benchmark or causal explanation claim."
+}

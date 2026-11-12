@@ -1,0 +1,106 @@
+purpose: research
+seed: 43
+output_root: runs
+dataset:
+  split_root: data/ucf_aligned_v1
+  test_references_allowed_in_training: false
+  caption_intervals_are_anomaly_labels: false
+  expected_detection_counts:
+    train: 1272
+    validation: 318
+    test: 290
+video:
+  frames: 16
+  size: 224
+  clip_seconds: 2.0
+  bag_clips: 8
+  max_caption_length: 64
+tokenizer:
+  min_frequency: 2
+  max_vocab_size: 12000
+model:
+  encoder_name: swin3d_t
+  weights: kinetics400
+  decoder_dim: 256
+  decoder_heads: 8
+  decoder_layers: 2
+  decoder_ffn: 1024
+  dropout: 0.1
+  max_caption_tokens: 64
+  semantic_steps: 8
+  semantic_temperature: 1.0
+  semantic_enabled: true
+  reconstruction_size: 64
+  reconstruction_hidden_dim: 128
+  activation_checkpointing: true
+  language_embedding_std: 0.02
+  normalize_caption_input: true
+  visual_prefix_scale: 1.0
+training:
+  device: cuda
+  precision: auto
+  deterministic: true
+  normal_batch_size: 1
+  caption_batch_size: 8
+  detection_batch_size: 1
+  gradient_accumulation_steps: 8
+  num_workers: 4
+  prefetch_factor: 2
+  max_grad_norm: 1.0
+  weight_decay: 0.01
+  min_learning_rate: 1.0e-07
+  learning_rates:
+    reconstruction: 0.0001
+    caption: 0.0001
+    joint: 0.0001
+  epochs:
+    reconstruction: 1
+    caption: 8
+    joint: 10
+  freeze_encoder:
+    reconstruction: true
+    caption: true
+    joint: false
+  steps_per_epoch:
+    reconstruction: null
+    caption: null
+    joint: null
+  mil_topk_fraction: 0.125
+  print_every_updates: 1
+  grounding_batch_size: 8
+  encoder_learning_rate_multiplier: 0.1
+  stage_accumulation_steps:
+    reconstruction: 8
+    caption: 1
+    joint: 8
+loss_weights:
+  reconstruction: 1.0
+  caption: 1.0
+  detection: 1.0
+  visual_detection: 0.25
+  temporal_smoothness: 0.0001
+  anomaly_sparsity: 8.0e-05
+inference:
+  sampling: bag
+  window_seconds: 2.0
+  stride_seconds: 2.0
+  max_caption_tokens: 32
+  clip_batch_size: 1
+  caption_every_window: false
+experiment: three_seed_matched_fusion_20261016
+grounding:
+  loss_weight: 0.1
+  margin: 0.2
+  negative_features_detached: true
+validation:
+  selection: low_false_alarm
+  max_false_positive_rate: 0.1
+  score_precision: float32
+  grounding_samples: 96
+  greedy_max_tokens: 32
+  minimum_distinct_captions: 8
+  minimum_shuffle_ce_increase: 0.02
+  require_caption_grounding_before_joint: true
+  joint_caption_eligibility_required: true
+  caption_ce_aggregation: per_caption
+experiment_protocol: docs/experiment_protocol.md

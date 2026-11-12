@@ -1,0 +1,8 @@
+name: joint-vad-captioning
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  # Activate this new environment, install the matching PyTorch wheel pair
+  # from the official CPU/cu126 index, then install requirements.txt.

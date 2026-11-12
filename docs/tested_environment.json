@@ -1,0 +1,16 @@
+{
+  "python": "3.11.17",
+  "packages": {
+    "torch": "2.10.0+cu126",
+    "torchvision": "0.25.0+cu126",
+    "av": "16.1.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "PyYAML": "6.0.3",
+    "tensorboard": "2.21.0",
+    "matplotlib": "3.11.2",
+    "Pillow": "12.3.0"
+  },
+  "record_kind": "Actual research environment; no claim that a fresh network install was performed."
+}

@@ -1,0 +1,115 @@
+{
+  "protocol": "ucf_aligned_v1",
+  "seed": 42,
+  "detection_video_counts": {
+    "train": 1272,
+    "val": 318,
+    "test": 290
+  },
+  "unique_content_counts": {
+    "train": 1272,
+    "val": 318,
+    "test": 289
+  },
+  "normal_video_counts": {
+    "train": 625,
+    "val": 156,
+    "test": 150
+  },
+  "active_caption_counts": {
+    "train": 17020,
+    "val": 4109,
+    "test": 1903
+  },
+  "active_caption_video_counts": {
+    "train": 1220,
+    "val": 303,
+    "test": 277
+  },
+  "raw_caption_count": 23542,
+  "raw_caption_timing_review_count": 370,
+  "active_caption_count_total": 23032,
+  "withheld_caption_count": 510,
+  "withheld_caption_reasons": {
+    "timing_review_required": 370,
+    "training_alias_of_held_out_test_content": 74,
+    "noncanonical_exact_content_alias": 66
+  },
+  "source_video_ids_assigned": 1900,
+  "excluded_training_video_ids": 20,
+  "excluded_training_aliases_of_test": 8,
+  "excluded_training_same_split_aliases": 12,
+  "within_test_duplicate_aliases": 1,
+  "official_test_temporal_annotation_rows": 290,
+  "class_counts": {
+    "train": {
+      "Abuse": 38,
+      "Ambiguous:Assault|Robbery": 1,
+      "Arrest": 36,
+      "Arson": 33,
+      "Assault": 37,
+      "Burglary": 69,
+      "Explosion": 23,
+      "Fighting": 36,
+      "Normal": 625,
+      "RoadAccidents": 102,
+      "Robbery": 115,
+      "Shooting": 22,
+      "Shoplifting": 23,
+      "Stealing": 76,
+      "Vandalism": 36
+    },
+    "val": {
+      "Abuse": 10,
+      "Arrest": 9,
+      "Arson": 8,
+      "Assault": 9,
+      "Burglary": 18,
+      "Explosion": 6,
+      "Fighting": 9,
+      "Normal": 156,
+      "RoadAccidents": 25,
+      "Robbery": 29,
+      "Shooting": 5,
+      "Shoplifting": 6,
+      "Stealing": 19,
+      "Vandalism": 9
+    },
+    "test": {
+      "Abuse": 2,
+      "Arrest": 5,
+      "Arson": 9,
+      "Assault": 3,
+      "Burglary": 13,
+      "Explosion": 21,
+      "Fighting": 5,
+      "Normal": 150,
+      "RoadAccidents": 23,
+      "Robbery": 5,
+      "Shooting": 23,
+      "Shoplifting": 21,
+      "Stealing": 5,
+      "Vandalism": 5
+    }
+  },
+  "validation_quotas": {
+    "Abuse": 10,
+    "Arrest": 9,
+    "Arson": 8,
+    "Assault": 9,
+    "Burglary": 18,
+    "Explosion": 6,
+    "Fighting": 9,
+    "Normal": 156,
+    "RoadAccidents": 25,
+    "Robbery": 29,
+    "Shooting": 5,
+    "Shoplifting": 6,
+    "Stealing": 19,
+    "Vandalism": 9
+  },
+  "ambiguous_group_training_only": [
+    "Assault050_x264",
+    "Robbery138_x264"
+  ]
+}

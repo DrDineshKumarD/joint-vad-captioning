@@ -1,0 +1,24 @@
+{
+  "protocol": "ucf_aligned_v1",
+  "seed": 42,
+  "official_test_policy": "Preserve all 290 UCF official test IDs; additionally supply 289 unique-content view.",
+  "split_assignment": "Assign exact-byte content groups together; official test has priority. Remove training aliases of test and retain one training canonical per exact-content group.",
+  "canonical_selection": "Prefer an official-test member where present, then a captioned member, then lexical video ID. Do not merge captions from discarded aliases.",
+  "validation_fraction": 0.2,
+  "validation_allocation": "Largest remainders by 14 category strata; retain single ambiguous Assault/Robbery content group in train; stable SHA256 of seed|video_id orders selection.",
+  "annotation_protocol": "Custom UCF-aligned UCA captions; not official UCA benchmark splits or scores.",
+  "caption_timing_policy": "Withhold rows with existing validation flags; preserve raw timestamps without clamping or rescaling.",
+  "supervision": "Reconstruction subset uses normal train videos only; caption/fusion training uses only eligible train annotations. Joint shared-encoder learning from anomalous captions is not strictly normal-only training.",
+  "validation_labels": "Video-level labels only; no validation temporal anomaly ground truth provided. Caption intervals are not anomaly intervals.",
+  "inference": "Read video_path only to load media; never tokenize class names, video IDs or paths. Ground-truth test captions/classes/intervals are scorer-only.",
+  "temporal_scoring": "Original test interval values and negative sentinels are unchanged. Resolve frame-index conventions and known frame endpoint issues before frame-level metrics.",
+  "preprocessing": "All frames/clips/augmentations/features inherit parent content-group split. Fit train-derived statistics only on train; use validation for selection/calibration; test once after design freeze.",
+  "checkpoints": "Audit pretrained checkpoint provenance. A model already trained on original UCA train may have seen 214 UCF test IDs and must not be used as a clean benchmark starting point.",
+  "limitations": [
+    "Exact-byte identity and known aliases checked; no claim of camera/scene/event disjointness or re-encoded/trimmed near-duplicate removal.",
+    "Prior full-decode timing reused after current byte-size checks; individual frame PTS not re-audited.",
+    "Official test retains one internal duplicate pair for benchmark membership; report unique-content secondary metrics separately.",
+    "Caption-quality filtering produces a custom filtered caption evaluation subset; report its coverage."
+  ],
+  "benchmark_comparison": "UCF test membership preserved but training uses deduplication, a held-out validation subset and caption supervision; report these differences when comparing published detection results."
+}
