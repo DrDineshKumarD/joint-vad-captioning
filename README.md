@@ -4,7 +4,7 @@ Research code for **Anomaly Detection and Caption Generation in Surveillance Vid
 
 This project studies anomaly detection and caption generation within one jointly trained surveillance-video model. It provides the model implementation, reviewed data splits, training and evaluation tools, and the numerical results used in the study.
 
-**Access:** this repository is private. Review access can be arranged through the authors. Dataset videos, original annotation sentences, trained checkpoints and cached features are acquired or generated separately.
+**Access:** this repository is public. Dataset videos, original annotation sentences, trained checkpoints and cached features are acquired or generated separately.
 
 ## Overview
 
@@ -39,7 +39,7 @@ The copies under `release_tools/resources/` support installation outside a sourc
 
 The recorded environment uses **Python 3.11**, **PyTorch 2.10.0** and **Torchvision 0.25.0** on Linux. See the complete [tested environment](docs/tested_environment.json).
 
-Clone the repository using a GitHub account with access, then create an environment:
+Clone the repository, then create an environment:
 
 ~~~bash
 git clone https://github.com/DrDineshKumarD/joint-vad-captioning.git
@@ -212,10 +212,13 @@ Official dense UCF-Crime results are three-seed mean ± sample standard deviatio
 | Joint B: visual + reconstruction error | 82.73 ± 0.29 | 22.10 ± 0.09 |
 | Joint D: B + predicted soft semantics | 80.84 ± 0.67 | 20.95 ± 1.14 |
 | Local RTFM adaptation | 75.84 ± 3.14 | 18.08 ± 3.19 |
+| Local TEVAD adaptation | 77.15 ± 3.49 | 19.76 ± 4.73 |
 
 Adding semantic input to B reduces dense-source ROC-AUC by **1.90 percentage points**, with a conditional 95% interval of **−2.97 to −0.90**. Transfer effects vary: screened XD-Violence and UBnormal have positive dataset-specific primary contrasts, while four other target intervals include zero.
 
-RTFM uses a different backbone, features, crop policy and training budget. Its results provide descriptive whole-system context and do not isolate the effect of captions.
+RTFM and TEVAD use different backbones, features, crop policies and training budgets. Its results provide descriptive whole-system context and do not isolate the effect of captions.
+
+The [local TEVAD experiment archive](baselines/tevad_local/) contains research scripts and three-seed aggregate results. It is not a turnkey reproduction package; checkpoints, features and external dependencies are not included. The TEVAD test had already been examined, and the caption checkpoint was not verified against an original-author checksum.
 
 The [saved results](results/) contain 104 metric rows and 32 paired contrasts. `jvc verify-results` checks their integrity; it does not rerun inference or recompute the study. Draw the saved-result figures with:
 
@@ -238,7 +241,7 @@ Read the [scientific scope](docs/study_scope.md), [recorded protocol](docs/exper
 
 ## Access, license and citation
 
-The repository remains **private**; access is arranged by the authors. See [repository access](docs/github_upload.md).
+The repository is **public**. See [repository access](docs/github_upload.md).
 
 The original-code license is **undecided**. Third-party software, pretrained weights and datasets retain their own terms; see [licensing](docs/licensing.md) and [third-party notices](THIRD_PARTY.md). Upstream baseline sources and weights are obtained separately at the revisions recorded in [baselines](baselines/).
 

@@ -6,7 +6,7 @@ The shared model uses the installed PyTorch/Torchvision implementation of Video 
 
 UCF-Crime videos, UCA caption text, UCSD, Avenue, ShanghaiTech, XD-Violence and UBnormal payloads/references are acquired from their original publishers. Public `data_specs/` records describe the study's split membership, reviewed timing metadata and integrity identities; they do not contain raw media or caption strings and do not grant rights to the underlying datasets.
 
-The local RTFM adaptation depends on external RTFM and I3D repositories. No external source tree or pretrained feature archive is included. `baselines/upstream_pins.json` identifies the versions used. Acquire and review them separately. TEVAD source, pretrained bundles and unfinished background work are not part of this release.
+The local RTFM adaptation depends on external RTFM and I3D repositories. No external source tree or pretrained feature archive is included. `baselines/upstream_pins.json` identifies the versions used. Acquire and review them separately. Our local TEVAD experiment scripts and aggregate results are included in `baselines/tevad_local/`. External TEVAD source trees, pretrained bundles, model weights, datasets and cached features are not included. Obtain third-party components separately under their own terms.
 
 Relevant method sources:
 

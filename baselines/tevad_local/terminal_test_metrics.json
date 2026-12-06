@@ -1,0 +1,39 @@
+{
+  "status": "COMPUTED_PENDING_INDEPENDENT_REVIEW",
+  "videos": 290,
+  "frames": 1111808,
+  "anomalous_frames": 84338,
+  "prediction_index_sha256": "b5159b93feb795aea8d4666549a01ae6bc91a3c71ec25e018798d02c1a973ce4",
+  "reference_labels_sha256": "1325c21d649b3b35c408e405a72ea3000109b90a2a79bccc30e53aaecaacb2bb",
+  "frame_projection": "repeat each native snippet probability over its 16-frame support, trim final support",
+  "per_seed": [
+    {
+      "seed": 42,
+      "roc_auc": 0.8099576311630879,
+      "average_precision": 0.24554917420909192
+    },
+    {
+      "seed": 43,
+      "roc_auc": 0.7626822147954069,
+      "average_precision": 0.19614010514419267
+    },
+    {
+      "seed": 44,
+      "roc_auc": 0.7417615605771549,
+      "average_precision": 0.15101250076203454
+    }
+  ],
+  "summary": {
+    "roc_auc": {
+      "mean": 0.7714671355118833,
+      "sample_sd": 0.03493647284481465
+    },
+    "average_precision": {
+      "mean": 0.19756726003843972,
+      "sample_sd": 0.04728449254172049
+    }
+  },
+  "seed43_training_environment_differs": true,
+  "test_previously_examined": true,
+  "caption_checkpoint_original_author_checksum_verified": false
+}
