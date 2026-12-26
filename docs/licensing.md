@@ -1,12 +1,7 @@
-# License decision pending
+# License
 
-No open-source license has yet been selected by the code owner. This preparation does not apply MIT or Apache 2.0 automatically. The project must not be described as MIT-licensed or freely reusable under MIT until the owner makes that choice.
+The original code in this repository is released under the MIT License. See [LICENSE](../LICENSE). It allows reuse, modification, distribution and commercial use, as long as the copyright and license notice are kept.
 
-A software license explains what others may do with the code. MIT is a free, short permission notice that allows reuse, modification, distribution and commercial use while requiring retention of its copyright and license notice. It does not itself require a paper citation. A citation request can be stated separately in the README and `CITATION.cff`.
+The MIT License covers only this project's own code and documentation. Datasets, UCA annotations, pretrained weights and third-party software keep their own terms; see [third-party notices](../THIRD_PARTY.md). Membership records in `data_specs/` do not grant rights to the underlying datasets.
 
-The author may discuss the choice with the research guide, then add the agreed license and actual copyright holder before public upload. Dataset, pretrained-weight and third-party software terms remain separate; a license for the original code does not replace those terms.
-
-Primary guidance:
-
-- https://choosealicense.com/licenses/mit/
-- https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository
+If you use this code in research, please cite the paper listed in [CITATION.cff](../CITATION.cff). This is a request, not a license condition.

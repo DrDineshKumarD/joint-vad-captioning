@@ -11,6 +11,6 @@ Status: prepared for author review; no remote repository or upload.
 
 The checks do not establish a fresh GPU study reproduction, a fresh dependency-environment installation, cloud CI success or a turnkey six-target external-data pipeline. No research training was started. Original data, checkpoints, paper files and background jobs were left untouched.
 
-Before public upload, finalize actual author/citation metadata, select the original-code license and use the real repository URL. The license remains undecided; this release grants no MIT permission automatically. See `github_upload.md` for publishing steps and `validation.json` for the machine-readable record.
+Before public upload, finalize actual author/citation metadata, select the original-code license and use the real repository URL. The license was still undecided at the time of this record; the MIT License was added on 26 December 2026. See `github_upload.md` for publishing steps and `validation.json` for the machine-readable record.
 
 New release code and documentation pass the staged whitespace check. The full-tree check flags preserved historical EOF blank lines, generated SVG path whitespace and archived CSV CRLF line endings; these are retained to keep the scientific source and archived result bytes unchanged.
