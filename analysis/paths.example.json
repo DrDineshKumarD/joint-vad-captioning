@@ -1,0 +1,19 @@
+{
+  "checkpoint": "/path/to/runs/{model}/checkpoints/last.pt",
+  "weight_registry": null,
+  "output": "outputs/additional",
+  "caption_references": "/path/to/test/caption_references.jsonl",
+  "ucf": {
+    "inputs": "/path/to/ucf/inputs/test.jsonl",
+    "labels": "/path/to/ucf/reference_labels.npz",
+    "scores": "/path/to/ucf/predictions/{model}/parents/{sample}.npz"
+  },
+  "datasets": {
+    "Ped1": {"inputs": "/path/to/ped1/inputs/test.jsonl", "labels": "/path/to/ped1/labels/{sample}.labels.npz", "groups": "/path/to/ped1/groups.json"},
+    "Ped2": {"inputs": "/path/to/ped2/inputs/test.jsonl", "mapping": "/path/to/ped2/references/test_mapping.jsonl"},
+    "Avenue": {"inputs": "/path/to/avenue/inputs/test.jsonl", "mapping": "/path/to/avenue/references/test_mapping.jsonl", "groups": "/path/to/avenue/groups.json"},
+    "ShanghaiTech": {"inputs": "/path/to/shanghaitech/inputs/test.jsonl", "mapping": "/path/to/shanghaitech/references/test_mapping.jsonl", "groups": "/path/to/shanghaitech/groups.json"},
+    "UBnormal": {"inputs": "/path/to/ubnormal/inputs/test.jsonl", "labels": "/path/to/ubnormal/labels/{sample}.labels.npz", "groups": "/path/to/ubnormal/groups.json"},
+    "XD": {"inputs": "/path/to/xd/inputs/test.jsonl", "all_inputs": "/path/to/xd/references/original_test_inputs.jsonl", "mapping": "/path/to/xd/references/test_mapping.jsonl", "annotations": "/path/to/XD-Violence/annotations.txt", "groups": "/path/to/xd/groups.json"}
+  }
+}
