@@ -289,4 +289,4 @@ The repository is **public**. See [repository access](docs/github_upload.md).
 
 The original code is released under the [MIT License](LICENSE). Third-party software, pretrained weights and datasets retain their own terms; see [licensing](docs/licensing.md) and [third-party notices](THIRD_PARTY.md). Upstream baseline sources and weights are obtained separately at the revisions recorded in [baselines](baselines/).
 
-[CITATION.cff](CITATION.cff) records the software title and repository address. Contributor metadata is provisional and will be finalized with the paper's author and publication details.
+[CITATION.cff](CITATION.cff) records the authors, title and repository address. Publication details will be added when the paper is published.

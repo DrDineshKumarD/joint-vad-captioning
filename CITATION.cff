@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this implementation, please cite the associated study. Author metadata will be finalized before public upload."
+message: "If you use this implementation, please cite the associated study."
 type: software
 title: "Caption-Based Semantic Features for Surveillance Video Anomaly Detection: A Shared-Encoder Framework and Multi-Dataset Evaluation"
 authors:
-  - name: "Joint VAD Captioning contributors"
+  - name: "Dinesh Kumar D"
+  - name: "Chemmalar Selvi G"
 version: 0.1.0
 license: MIT
 abstract: "Research implementation with separate visual, soft semantic and reconstruction-error channels under shared supervision."
