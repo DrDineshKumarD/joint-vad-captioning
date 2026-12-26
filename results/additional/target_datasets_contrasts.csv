@@ -1,0 +1,41 @@
+dataset,measure,contrast,mean_difference,ci95_low,ci95_high,seed_42,seed_43,seed_44
+Ped1,frame ROC-AUC,D minus B,-2.0859,-5.4051,1.4362,0.5558,-2.3383,-4.4751
+Ped1,frame ROC-AUC,C minus A,0.4703,-2.5441,3.7134,1.1695,0.6505,-0.4092
+Ped1,frame ROC-AUC,B minus A,0.1601,-0.4048,0.7256,0.6716,-0.4532,0.2618
+Ped1,frame ROC-AUC,D minus C,-2.3960,-4.0276,-0.7497,0.0579,-3.4420,-3.8040
+Ped1,frame ROC-AUC,D minus A,-1.9258,-5.4315,1.7712,1.2274,-2.7915,-4.2133
+Ped2,frame ROC-AUC,D minus B,5.8973,-2.4182,11.8654,2.8070,14.1953,0.6896
+Ped2,frame ROC-AUC,C minus A,4.2856,-4.9508,10.5672,2.1110,8.3654,2.3802
+Ped2,frame ROC-AUC,B minus A,0.3348,-0.5384,0.9817,-3.2579,1.4003,2.8620
+Ped2,frame ROC-AUC,D minus C,1.9466,-3.0866,7.2636,-2.5620,7.2303,1.1714
+Ped2,frame ROC-AUC,D minus A,6.2321,-2.3560,12.2888,-0.4509,15.5957,3.5516
+Avenue,frame ROC-AUC,D minus B,-4.6317,-9.3216,0.8048,-2.0423,-7.0231,-4.8297
+Avenue,frame ROC-AUC,C minus A,-0.5797,-3.6118,3.1741,2.4420,-2.1999,-1.9812
+Avenue,frame ROC-AUC,B minus A,-0.2074,-0.8324,0.5171,0.9577,-0.7082,-0.8716
+Avenue,frame ROC-AUC,D minus C,-4.2593,-7.2439,-1.3527,-3.5266,-5.5313,-3.7201
+Avenue,frame ROC-AUC,D minus A,-4.8390,-9.7472,1.0928,-1.0846,-7.7312,-5.7013
+ShanghaiTech,frame ROC-AUC,D minus B,0.1823,-3.5776,3.9233,-4.4223,5.5125,-0.5433
+ShanghaiTech,frame ROC-AUC,C minus A,2.5350,-0.3930,5.4518,2.0977,7.3249,-1.8177
+ShanghaiTech,frame ROC-AUC,B minus A,0.4159,0.0534,0.9779,0.4090,-0.4267,1.2654
+ShanghaiTech,frame ROC-AUC,D minus C,-1.9368,-3.5585,0.0086,-6.1111,-2.2392,2.5397
+ShanghaiTech,frame ROC-AUC,D minus A,0.5981,-3.1544,4.4392,-4.0134,5.0858,0.7220
+UBnormal,frame ROC-AUC,D minus B,2.7106,0.6007,4.7861,2.4591,3.1800,2.4927
+UBnormal,frame ROC-AUC,C minus A,2.3684,0.2076,4.5628,2.5808,1.9788,2.5457
+UBnormal,frame ROC-AUC,B minus A,-0.0142,-0.2280,0.1872,-0.0541,-0.0876,0.0992
+UBnormal,frame ROC-AUC,D minus C,0.3280,-0.9950,1.4185,-0.1758,1.1136,0.0462
+UBnormal,frame ROC-AUC,D minus A,2.6964,0.5908,4.8062,2.4049,3.0924,2.5919
+XD-Violence,"PR-AUC (legacy trapezoidal, main)",D minus B,2.3151,1.1307,3.3746,2.5443,-0.5708,4.9718
+XD-Violence,"PR-AUC (legacy trapezoidal, main)",C minus A,1.3054,-0.0032,2.6044,2.3149,-1.0266,2.6280
+XD-Violence,"PR-AUC (legacy trapezoidal, main)",B minus A,-0.1028,-0.2464,0.0409,-0.1781,-0.0875,-0.0428
+XD-Violence,"PR-AUC (legacy trapezoidal, main)",D minus C,0.9069,0.1617,1.5961,0.0513,0.3684,2.3010
+XD-Violence,"PR-AUC (legacy trapezoidal, main)",D minus A,2.2123,1.0107,3.2749,2.3662,-0.6583,4.9290
+XD-Violence,frame ROC-AUC,D minus B,1.3082,0.4695,2.2467,1.2461,0.1324,2.5460
+XD-Violence,frame ROC-AUC,C minus A,1.0264,0.2207,1.9541,1.5285,-0.3299,1.8806
+XD-Violence,frame ROC-AUC,B minus A,-0.1013,-0.1865,-0.0203,-0.1285,0.0770,-0.2524
+XD-Violence,frame ROC-AUC,D minus C,0.1804,-0.3009,0.6267,-0.4110,0.5394,0.4129
+XD-Violence,frame ROC-AUC,D minus A,1.2068,0.3829,2.1290,1.1176,0.2094,2.2935
+XD-Violence,average precision,D minus B,2.3019,1.1225,3.3606,2.5192,-0.5682,4.9548
+XD-Violence,average precision,C minus A,1.2982,-0.0047,2.6008,2.3085,-1.0297,2.6157
+XD-Violence,average precision,B minus A,-0.1024,-0.2459,0.0410,-0.1779,-0.0876,-0.0417
+XD-Violence,average precision,D minus C,0.9014,0.1581,1.5892,0.0328,0.3739,2.2974
+XD-Violence,average precision,D minus A,2.1995,0.9968,3.2600,2.3413,-0.6558,4.9131
