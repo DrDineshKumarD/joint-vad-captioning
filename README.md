@@ -1,6 +1,6 @@
-# Joint Anomaly Detection and Caption Generation
+# Caption-Based Semantic Features for Surveillance Video Anomaly Detection
 
-Research code for **Anomaly Detection and Caption Generation in Surveillance Videos: A Joint Learning Framework**.
+Research code for **Caption-Based Semantic Features for Surveillance Video Anomaly Detection: A Shared-Encoder Framework and Multi-Dataset Evaluation**.
 
 This project studies anomaly detection and caption generation within one jointly trained surveillance-video model. It provides the model implementation, reviewed data splits, training and evaluation tools, and the numerical results used in the study.
 
@@ -27,7 +27,8 @@ The study evaluates feature contributions within this shared learning framework.
 | `scripts/` | Experiment runners, evaluation helpers and historical development tools |
 | `configs/` | Recorded training settings and four-arm configurations |
 | `data_specs/` | Split membership, content groups and annotation identities |
-| `results/` | Saved aggregate metrics and paired comparisons |
+| `results/` | Saved aggregate metrics and paired comparisons; `results/additional/` holds the later analyses |
+| `analysis/` | Scripts for the later analyses: target datasets with all four models, caption scores, speed, anomaly types and score curves |
 | `reproduce/` | Code for drawing result figures from saved measurements |
 | `baselines/` | Local RTFM adaptation notes and upstream revision records |
 | `tests/` | CPU checks using synthetic or temporary inputs |
@@ -91,7 +92,7 @@ These checks use synthetic or temporary inputs and do not require the surveillan
 | Avenue and ShanghaiTech | Fixed-source transfer evaluation |
 | XD-Violence and UBnormal | Fixed-source transfer evaluation |
 
-UCA supplies captions for UCF-Crime footage; it is not an independent video benchmark. External evaluation uses the same source-trained B/D models without target fitting.
+UCA supplies captions for UCF-Crime footage; it is not an independent video benchmark. External evaluation uses the same source-trained models (A, B, C and D) without target fitting.
 
 The source assignment contains:
 
@@ -216,9 +217,52 @@ Official dense UCF-Crime results are three-seed mean ± sample standard deviatio
 
 Adding semantic input to B reduces dense-source ROC-AUC by **1.90 percentage points**, with a conditional 95% interval of **−2.97 to −0.90**. Transfer effects vary: screened XD-Violence and UBnormal have positive dataset-specific primary contrasts, while four other target intervals include zero.
 
-RTFM and TEVAD use different backbones, features, crop policies and training budgets. Its results provide descriptive whole-system context and do not isolate the effect of captions.
+RTFM and TEVAD use different backbones, features, crop policies and training budgets. Their results provide descriptive whole-system context and do not isolate the effect of captions.
 
 The [local TEVAD experiment archive](baselines/tevad_local/) contains research scripts and three-seed aggregate results. It is not a turnkey reproduction package; checkpoints, features and external dependencies are not included. The TEVAD test had already been examined, and the caption checkpoint was not verified against an original-author checksum.
+
+### All four models on the target datasets
+
+Three-seed means. Values are frame ROC-AUC (%), except XD-Violence, which uses the trapezoidal PR-AUC (%). Brackets show 95% intervals from resampling groups of related videos.
+
+| Dataset | A | B | C | D | C minus A | D minus B |
+|---|---:|---:|---:|---:|---:|---:|
+| Ped1 | 54.43 | 54.59 | 54.90 | 52.51 | +0.47 [−2.54, +3.71] | −2.09 [−5.41, +1.44] |
+| Ped2 | 44.05 | 44.39 | 48.34 | 50.28 | +4.29 [−4.95, +10.57] | +5.90 [−2.42, +11.87] |
+| Avenue | 63.57 | 63.36 | 62.99 | 58.73 | −0.58 [−3.61, +3.17] | −4.63 [−9.32, +0.80] |
+| ShanghaiTech | 51.12 | 51.54 | 53.66 | 51.72 | +2.53 [−0.39, +5.45] | +0.18 [−3.58, +3.92] |
+| UBnormal | 52.78 | 52.76 | 55.15 | 55.47 | +2.37 [+0.21, +4.56] | +2.71 [+0.60, +4.79] |
+| XD-Violence | 55.20 | 55.10 | 56.51 | 57.42 | +1.31 [−0.00, +2.60] | +2.32 [+1.13, +3.37] |
+
+The caption input helps on UBnormal in all three seeds, and on XD-Violence in two of three seeds. The other datasets show no clear effect. A and C were tested after the B and D results were known. The intervals keep the trained seeds fixed and are not corrected for multiple comparisons.
+
+### Caption quality
+
+Captions of 1,903 UCF-Crime test clips (277 videos), three-seed means, one reference per annotation:
+
+| Model | BLEU-1 | BLEU-4 | METEOR | ROUGE-L | CIDEr-D |
+|---|---:|---:|---:|---:|---:|
+| A | 27.18 | 4.64 | 11.80 | 25.94 | 18.65 |
+| B | 27.18 | 4.63 | 11.82 | 25.93 | 18.47 |
+| C | 27.28 | 4.60 | 11.66 | 25.87 | 18.28 |
+| D | 27.05 | 4.58 | 11.61 | 25.78 | 17.57 |
+| Chance (captions from other videos) | 23.73 | 2.85 | 9.22 | 22.12 | 9.68 |
+
+The captions are better than chance, but they are often generic. The clip times come from the reference, and the split is this project's own, so these scores are not comparable with published UCA results.
+
+### Speed
+
+One 16-frame window takes about 45 to 46 ms on an NVIDIA RTX A4000 (median of 100 runs, mixed precision), with about 0.5 GB of peak GPU memory. This includes the encoder, reconstruction, the soft caption rollout and the detector, but not video decoding. All four models run every part, so their speed is about the same.
+
+### Anomaly types and score curves
+
+The caption input lowers ROC-AUC most for Explosion (−2.49), RoadAccidents (−2.02) and Shooting (−1.59) among the types with at least 10 videos. This comparison is exploratory. The figure shows two good and two failed videos, chosen by a fixed rule stated in `analysis/score_curves.py`.
+
+![Anomaly scores of models B and D on two good and two failed videos](docs/assets/score_curves.svg)
+
+See [analysis](analysis/README.md) for the commands and [results/additional](results/additional/) for the full tables.
+
+### Saved results
 
 The [saved results](results/) contain 104 metric rows and 32 paired contrasts. `jvc verify-results` checks their integrity; it does not rerun inference or recompute the study. Draw the saved-result figures with:
 
@@ -231,7 +275,7 @@ The figures are written under `figures/` from existing measurements.
 ## Reproducibility and interpretation
 
 - The four-arm study measures feature use within joint learning. It does not establish that joint training outperforms matched single-task training.
-- Detection scores do not establish generated-caption quality or explanation faithfulness. Caption-fusion effects are not uniformly positive.
+- Automatic caption scores do not establish that a caption explains an anomaly correctly; no human ratings are included. Caption-fusion effects are not uniformly positive.
 - Source validation and test results were observed during development. Alternate content supports are correlated sensitivity analyses.
 - Conditional intervals resample video/content units with the fitted seeds held fixed; they do not estimate uncertainty over new training runs.
 - The release provides source training/evaluation commands and external adapter modules. A fresh end-to-end GPU reproduction of the complete study has not been verified.
@@ -243,6 +287,6 @@ Read the [scientific scope](docs/study_scope.md), [recorded protocol](docs/exper
 
 The repository is **public**. See [repository access](docs/github_upload.md).
 
-The original-code license is **undecided**. Third-party software, pretrained weights and datasets retain their own terms; see [licensing](docs/licensing.md) and [third-party notices](THIRD_PARTY.md). Upstream baseline sources and weights are obtained separately at the revisions recorded in [baselines](baselines/).
+The original code is released under the [MIT License](LICENSE). Third-party software, pretrained weights and datasets retain their own terms; see [licensing](docs/licensing.md) and [third-party notices](THIRD_PARTY.md). Upstream baseline sources and weights are obtained separately at the revisions recorded in [baselines](baselines/).
 
 [CITATION.cff](CITATION.cff) records the software title and repository address. Contributor metadata is provisional and will be finalized with the paper's author and publication details.

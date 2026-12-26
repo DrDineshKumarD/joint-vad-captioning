@@ -48,3 +48,6 @@ release_tools/resources/**/__pycache__/
 id_rsa*
 id_ed25519*
 .DS_Store
+
+# Local paths for analysis/
+analysis/paths.local.json
